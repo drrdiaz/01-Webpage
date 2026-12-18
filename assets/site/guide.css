@@ -35,7 +35,7 @@ li{margin-top:.85em;padding-left:.35em}
 li::marker{color:var(--teal)}
 #treatment,#resources{grid-template-columns:1fr 1.5fr}
 #treatment{background:white}
-section:not(#questions,#basics)>div:has(+div){align-self:start;position:sticky;top:40px}
+:where(.patient-guide) section:not(#questions,#basics)>div:has(+div){align-self:start;position:sticky;top:40px}
 article{position:relative;border-left:1px solid #97bcb7;padding:0 0 38px 36px}
 article:before{content:"";position:absolute;left:-7px;top:7px;border-radius:50%;width:13px;height:13px;background:var(--teal);box-shadow:0 0 0 5px #e4efea}
 article:last-child{padding-bottom:0;border-color:transparent}
@@ -58,7 +58,7 @@ h1{font-size:8.2vw}
 .contents a{font-size:18px}
 .contents small{display:none}
 section,#resources,#treatment{display:block;padding-block:48px}
-section:not(#questions,#basics)>div:has(+div){position:static}
+:where(.patient-guide) section:not(#questions,#basics)>div:has(+div){position:static}
 aside,.stages,.links{margin-top:36px}
 section h2{margin:12px 0 20px}
 }
@@ -147,7 +147,7 @@ section .jump{display:inline-flex;gap:10px;align-items:center;color:var(--teal);
 .meta{margin-top:10px;font-size:15px}
 @media(max-width:900px){
 #urgent,#effects,#resources,#treatment{display:block}
-section:not(#questions,#basics)>div:has(+div){position:static}
+:where(.patient-guide) section:not(#questions,#basics)>div:has(+div){position:static}
 #urgent .answers,#effects .answers,.stages,.links{margin-top:32px}
 .help+.help{margin-left:0;display:block}
 }
