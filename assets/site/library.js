@@ -158,6 +158,7 @@
   const sheet=document.createElement('dialog');
   sheet.id='topicSheet';
   sheet.innerHTML=`<div class="topicBar">
+    <a href="index.html">Home</a>
     <button type="button" class="topicBack">← Back</button>
     <a href="#all-topics">All topics</a>
     <a href="#urgent">Get help</a>
@@ -373,7 +374,7 @@
   const bar=reader.querySelector('.progress');
   const hero=document.querySelector('.hero');
   function update(){
-    reader.hidden=window.scrollY<hero.offsetHeight-90;
+    reader.hidden=window.scrollY<hero.querySelector('header').offsetHeight;
     bar.style.transform='scaleX('+window.scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';
   }
   window.addEventListener('scroll',update,{passive:true});

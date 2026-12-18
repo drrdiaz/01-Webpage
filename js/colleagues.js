@@ -441,7 +441,7 @@
   });
   let active = -1;
   function updateReader() {
-    reader.hidden = scrollY < hero.offsetHeight - 64;
+    reader.hidden = scrollY < hero.querySelector('header').offsetHeight;
     if (reader.hidden) closeIndex();
     const at = sections.reduce((last, section, i) => section.getBoundingClientRect().top < 125 ? i : last, 0);
     if (at !== active) {
