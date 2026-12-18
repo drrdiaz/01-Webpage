@@ -31,7 +31,7 @@
 <a class="byline" href="about-rodrigo.html"><picture><source type="image/webp" srcset="assets/rodrigo-diaz-160.webp 160w" sizes="80px"><img src="assets/rodrigo-diaz.jpg" alt="" decoding="async" width="1254" height="1254"></picture><span>Dr Rodrigo Diaz <b>MD, FRANZCR</b><em>Icon Cancer Centre Maitland</em></span></a>
 <button type="button" data-library class="launch" aria-haspopup="dialog"><i class="glass"></i>Search the library <kbd>/</kbd></button>
 </div></div>
-<nav class="library-shortcuts" aria-label="Colleague sections"><a href="#calculators">Tools</a><a href="#resources">Library</a><a href="#reviews">Videos</a><a href="#linkedin-archive">Insights</a><a href="#calendar">Calendar</a></nav>
+<nav class="library-shortcuts" aria-label="Colleague sections"><a href="#reviews">Videos</a><a href="#linkedin-archive">Insights</a><a href="#calculators">Tools</a><a href="#resources">Library</a><a href="#calendar">Calendar</a></nav>
 <div class="reader" hidden>
   <a class="brand" href="index.html" aria-label="RadOncVault home"><i class="mark"></i>RadOnc<span>Vault</span></a><a class="home-link" href="index.html">Go back home</a>
   <button class="index-toggle" aria-controls="directory-index" aria-expanded="false">Sections <i class="down"></i></button>
@@ -56,6 +56,56 @@
     <button class="saved-open" hidden>Saved resources <span>0</span></button>
   </div>
 <div class="directory">
+  <section id="reviews">
+    <div class="edition">
+      <small>Weekly video reviews</small>
+      <h2>The RadOnc Five</h2>
+      <div class="weekly" role="region" aria-label="The RadOnc Five videos">
+        <div class="episode-controls" hidden>
+          <output aria-live="polite" aria-atomic="true"></output>
+          <button type="button" aria-label="Previous video">←</button>
+          <button type="button" aria-label="Next video">→</button>
+        </div>
+        <!-- Add each new episode first. Match its unique video id to the caption href. -->
+        <div class="episode" data-site-label="Breast" data-date="December 2026">
+          <video id="sabcs" controls playsinline preload="none" poster="assets/reviews/sabcs-2026-720.webp" aria-label="The RadOnc Five, SABCS 2026 breast cancer special edition" src="assets/reviews/sabcs-2026.mp4">
+            <track kind="captions" src="assets/reviews/sabcs-2026.vtt" srclang="en" label="English">
+          </video>
+          <div class="episode-copy">
+            <div class="episode-meta">Breast · December 2026 · 1:15</div>
+            <a data-review="The RadOnc Five" href="#sabcs">SABCS 2026 · Breast cancer special edition</a>
+            <p>Dr Rodrigo Diaz reviews highlights from the San Antonio Breast Cancer Symposium.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="posts" id="linkedin-archive">
+    <div>
+      <small>From LinkedIn · Updated 18 Dec 2026</small>
+      <h2>Clinical insights</h2>
+      </div>
+      <div id="archive-browser" hidden>
+        <label><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+          <input type="search" aria-label="Search LinkedIn posts" placeholder="Search by trial or topic">
+        </label>
+        <select aria-label="Filter posts by tumour site"><option value="">All tumour sites</option></select>
+        <div class="archive-controls">
+          <output aria-live="polite"></output>
+          <button type="button" aria-label="Previous posts">←</button>
+          <button type="button" aria-label="Next posts">→</button>
+        </div>
+        <div class="archive-results"></div>
+        <button type="button" class="archive-all" aria-expanded="false">Browse all posts</button>
+      </div>
+      <div id="post-list">
+        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-palliativecare-bonemetastases-share-7539105021620264960-AipA/" target="_blank" rel="noopener"><time datetime="2026-12-17">17 Dec 2026</time><span>SUPR-3D · Palliative radiotherapy for bone metastases</span><i class="up"></i></a>
+        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-sbrt-mrlinac-share-7538706964810457089-izkB/" target="_blank" rel="noopener"><time datetime="2026-12-16">16 Dec 2026</time><span>SMART ONE · Single-fraction MR-guided SBRT</span><i class="up"></i></a>
+        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-meningioma-neurooncology-share-7538349424259809280-Au72/" target="_blank" rel="noopener"><time datetime="2026-12-15">15 Dec 2026</time><span>SEaSTORM · Radiotherapy for grade 2 and 3 meningioma</span><i class="up"></i></a>
+        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-lungcancer-nsclc-share-7537986009293283328-THIK/" target="_blank" rel="noopener"><time datetime="2026-12-14">14 Dec 2026</time><span>PUMA · Adaptive radiotherapy for stage III NSCLC</span><i class="up"></i></a>
+      </div>
+      <a class="profile" href="https://www.linkedin.com/in/rodrigo-diaz-5ab67b88/" target="_blank" rel="noopener">Follow Dr Rodrigo Diaz on LinkedIn <i class="up"></i></a>
+  </section>
   <section id="calculators">
     <div class="tools-heading">
       <h2>Calculators &amp; tools</h2>
@@ -119,11 +169,11 @@
             <span class="coll-link__name">MD Anderson Clinical Calculators</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
-          <a href="https://www.mdcalc.com/calc/4037/radiation-biologically-effective-dose-bed-calculator" target="_blank" class="coll-link">
+          <a href="https://www.mdcalc.com/calc/10111/radiation-biologically-effective-dose-bed-calculator" target="_blank" class="coll-link">
             <span class="coll-link__name">BED Calculator (MDCalc)</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
-          <a href="https://www.mdcalc.com/calc/10157/eqd2-calculator-radiation-oncology" target="_blank" class="coll-link">
+          <a href="https://www.mdcalc.com/calc/10111/radiation-biologically-effective-dose-bed-calculator" target="_blank" class="coll-link">
             <span class="coll-link__name">EQD2 Calculator (MDCalc)</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
@@ -165,7 +215,7 @@
         </div>
         <div class="link-group" id="c-staging" data-group="Cancer staging"><h3>Cancer staging</h3>
         <div class="coll-link-grid">
-          <a href="https://cancerstaging.org" target="_blank" class="coll-link">
+          <a href="https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/cancer-staging-systems/" target="_blank" class="coll-link">
             <span class="coll-link__name">AJCC Cancer Staging</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
@@ -290,7 +340,7 @@
             <span class="coll-link__name">Cancer Council Australia</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
-          <a href="https://www.sahmri.org/trials/" target="_blank" class="coll-link">
+          <a href="https://sahmri.org.au/" target="_blank" class="coll-link">
             <span class="coll-link__name">SAHMRI &mdash; South Australian Health &amp; Medical Research</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
@@ -420,54 +470,6 @@
     <a href="#c-prostate">Prostate nomograms <i></i></a>
     </div>
   </details>
-  </section>
-  <section id="reviews">
-    <div class="edition">
-      <small>Weekly video reviews</small>
-      <h2>The RadOnc Five</h2>
-      <div class="weekly" role="region" aria-label="The RadOnc Five videos">
-        <div class="episode-controls" hidden>
-          <output aria-live="polite" aria-atomic="true"></output>
-          <button type="button" aria-label="Previous video">←</button>
-          <button type="button" aria-label="Next video">→</button>
-        </div>
-        <!-- Add each new episode first. Match its unique video id to the caption href. -->
-        <div class="episode" data-site-label="Breast" data-date="December 2026">
-          <video id="sabcs" controls playsinline preload="none" poster="assets/reviews/sabcs-2026-720.webp" aria-label="The RadOnc Five, SABCS 2026 breast cancer special edition" src="assets/reviews/sabcs-2026.mp4"></video>
-          <div class="episode-copy">
-            <div class="episode-meta">Breast · December 2026 · 1:15</div>
-            <a data-review="The RadOnc Five" href="#sabcs">SABCS 2026 · Breast cancer special edition</a>
-            <p>Dr Rodrigo Diaz reviews highlights from the San Antonio Breast Cancer Symposium.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="posts" id="linkedin-archive">
-    <div>
-      <small>From LinkedIn · Updated 18 Dec 2026</small>
-      <h2>Clinical insights</h2>
-      </div>
-      <div id="archive-browser" hidden>
-        <label><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
-          <input type="search" aria-label="Search LinkedIn posts" placeholder="Search by trial or topic">
-        </label>
-        <select aria-label="Filter posts by tumour site"><option value="">All tumour sites</option></select>
-        <div class="archive-controls">
-          <output aria-live="polite"></output>
-          <button type="button" aria-label="Previous posts">←</button>
-          <button type="button" aria-label="Next posts">→</button>
-        </div>
-        <div class="archive-results"></div>
-        <button type="button" class="archive-all" aria-expanded="false">Browse all posts</button>
-      </div>
-      <div id="post-list">
-        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-palliativecare-bonemetastases-share-7539105021620264960-AipA/" target="_blank" rel="noopener"><time datetime="2026-12-17">17 Dec 2026</time><span>SUPR-3D · Palliative radiotherapy for bone metastases</span><i class="up"></i></a>
-        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-sbrt-mrlinac-share-7538706964810457089-izkB/" target="_blank" rel="noopener"><time datetime="2026-12-16">16 Dec 2026</time><span>SMART ONE · Single-fraction MR-guided SBRT</span><i class="up"></i></a>
-        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-meningioma-neurooncology-share-7538349424259809280-Au72/" target="_blank" rel="noopener"><time datetime="2026-12-15">15 Dec 2026</time><span>SEaSTORM · Radiotherapy for grade 2 and 3 meningioma</span><i class="up"></i></a>
-        <a data-review="LinkedIn" href="https://www.linkedin.com/posts/rodrigo-diaz-5ab67b88_radonc-lungcancer-nsclc-share-7537986009293283328-THIK/" target="_blank" rel="noopener"><time datetime="2026-12-14">14 Dec 2026</time><span>PUMA · Adaptive radiotherapy for stage III NSCLC</span><i class="up"></i></a>
-      </div>
-      <a class="profile" href="https://www.linkedin.com/in/rodrigo-diaz-5ab67b88/" target="_blank" rel="noopener">Follow Dr Rodrigo Diaz on LinkedIn <i class="up"></i></a>
   </section>
   <section id="calendar">
     <div>
@@ -621,7 +623,7 @@
             </div>
             <div class="conf-row__dates">29 May&ndash;2 Jun 2026</div>
             <div class="conf-row__location">Chicago, IL</div>
-            <div><a href="https://conferences.asco.org/am/attend" target="_blank" class="conf-row__link">Website &#8599;</a></div>
+            <div><a href="https://www.asco.org/annual-meeting/" target="_blank" class="conf-row__link">Website &#8599;</a></div>
           </div>
 
           <div class="conf-row">
@@ -664,7 +666,7 @@
             <span class="coll-link__name">ISRS Congress</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
-          <a href="https://conferences.asco.org/am/attend" target="_blank" class="coll-link">
+          <a href="https://www.asco.org/annual-meeting/" target="_blank" class="coll-link">
             <span class="coll-link__name">ASCO Annual Meeting</span>
             <span class="coll-link__arrow">&#8599;</span>
           </a>
