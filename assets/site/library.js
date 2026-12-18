@@ -162,18 +162,12 @@
     <button type="button" class="topicBack">← Back</button>
     <a href="#all-topics">All topics</a>
     <a href="#urgent">Get help</a>
+    <button type="button" class="guide-top">Back to top</button>
     <button type="button" class="topicClose">Close <span aria-hidden="true">×</span></button>
   </div><div class="topicBody"></div>`;
   document.body.append(sheet);
   const body=sheet.querySelector('.topicBody');
-  const topicTop=document.createElement('button');
-  topicTop.type='button';
-  topicTop.className='to-start floating-top';
-  topicTop.hidden=true;
-  topicTop.textContent='Back to top';
-  topicTop.onclick=()=>body.scrollTo(0,0);
-  body.addEventListener('scroll',()=>{topicTop.hidden=body.scrollTop<120},{passive:true});
-  sheet.append(topicTop);
+  sheet.querySelector('.guide-top').onclick=()=>body.scrollTo(0,0);
   const back=sheet.querySelector('.topicBack');
   const close=sheet.querySelector('.topicClose');
   const sections=[...document.querySelectorAll('main > section[data-topic]')];
