@@ -323,6 +323,9 @@
     poster.src = video.poster;
     poster.alt = '';
     poster.loading = 'lazy';
+    poster.decoding = 'async';
+    poster.width = 720;
+    poster.height = 1280;
     button.append(poster,episode.querySelector('a').textContent);
     button.onclick = () => { showVideo(i); weekly.scrollIntoView(); video.focus({preventScroll:true}); };
     playlist.append(button);

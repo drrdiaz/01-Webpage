@@ -227,3 +227,4 @@ footer.wrap{padding-bottom:4.5rem}
  .patient-guide .reader:not([hidden]) .guide-top{grid-area:2/2/3/4}
  .patient-guide .reader:not([hidden]) .stageLink[href="#all-topics"]{grid-column:1}
 }
+picture{display:contents}

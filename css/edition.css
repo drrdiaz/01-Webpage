@@ -85,7 +85,7 @@ main .hero .byline b {display:inline;color:#cfdfdf}
 }
 #calculators .featured .clinical-tool::before {
  content:"";display:block;aspect-ratio:1.52;background:#04131e url(../assets/clinical-art.png) 0 0/201% 201% no-repeat
-}
+;background-image:image-set(url(../assets/clinical-art-1536.webp) type("image/webp"),url(../assets/clinical-art.png) type("image/png"))}
 #calculators .featured #c-prostate .clinical-tool::before {background-position:100% 0}
 #calculators .featured #c-dose .clinical-tool::before {background-position:0 100%}
 #calculators .featured #c-sbrt .clinical-tool::before {background-position:100% 100%}
@@ -102,7 +102,7 @@ main .hero .byline b {display:inline;color:#cfdfdf}
 }
 #resources .site-picker button:before {
  content:"";display:block;width:min(88%,116px);aspect-ratio:1;
- background:url(../assets/atlas-art.png) 0 0/400% 200% no-repeat;mix-blend-mode:multiply
+ background:url(../assets/atlas-art.png) 0 0/400% 200% no-repeat;background-image:image-set(url(../assets/atlas-art-1600.webp) type("image/webp"),url(../assets/atlas-art.png) type("image/png"));mix-blend-mode:multiply
 }
 #resources .site-picker button:nth-child(2):before {background-position:33.333% 0}
 #resources .site-picker button:nth-child(3):before {background-position:66.667% 0}
