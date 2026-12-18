@@ -3,7 +3,7 @@ header{z-index:3;height:clamp(72px,6vw,100px)}
 [aria-current]{color:var(--a);text-decoration:underline;text-underline-offset:7px}
 .hero{height:auto;min-height:0;padding:0;overflow:visible}
 .hero:after{display:none}
-.hero:before{inset:0;width:auto;height:auto;background:url(banner.jpg) right 28%/cover no-repeat;mask:linear-gradient(90deg,transparent 30%,#0003 46%,black 70%),linear-gradient(transparent,black 30%,black 78%,transparent);mask-composite:intersect}
+.hero:before{inset:0;width:auto;height:auto;background:url(banner.jpg) right 28%/cover no-repeat;background-image:image-set(url(banner-1900.webp) type("image/webp"),url(banner.jpg) type("image/jpeg"));mask:linear-gradient(90deg,transparent 30%,#0003 46%,black 70%),linear-gradient(transparent,black 30%,black 78%,transparent);mask-composite:intersect}
 .cover{padding:clamp(56px,5vw,105px) var(--pad) clamp(56px,5.5vw,115px)}
 .cover small,section>div>small{display:flex;align-items:center;gap:14px}
 .cover small:before,section>div>small:before{content:"";width:34px;height:1px;background:currentColor}
@@ -255,3 +255,11 @@ details[id]{scroll-margin-top:28px}
 #suitability .nextStep{background:#e9f3ef;padding:20px 24px;border-left:3px solid var(--teal);margin-top:24px}
 #medicines>div:first-child a{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:900px){#suitability{display:block}#suitability>div:first-child{position:static;margin-bottom:36px}}
+
+.guide-byline{margin-top:20px;font:400 14px/1.6 "DM Sans",sans-serif;color:#dcebea}
+.guide-byline a{color:#a0eddd;text-decoration:underline;text-underline-offset:3px}
+.guide-byline span{white-space:nowrap}
+
+@media(max-width:600px){
+.hero:before{background-image:image-set(url(banner-960.webp) type("image/webp"),url(banner.jpg) type("image/jpeg"))}
+}
