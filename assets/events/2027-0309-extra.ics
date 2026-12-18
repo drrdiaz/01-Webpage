@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-0309-extra@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:TROG · Clinical research and technical workshops
+LOCATION:Hobart\, TAS
+URL:https://www.trogasm.com.au/workshops
+END:VEVENT
+END:VCALENDAR

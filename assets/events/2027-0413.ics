@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-0413@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:FLiRO · Leadership in radiation oncology\, part 2
+LOCATION:Melbourne\, VIC
+URL:https://www.ranzcr.edu.au/events/
+END:VEVENT
+END:VCALENDAR

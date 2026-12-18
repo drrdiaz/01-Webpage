@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-0224@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:COSA · Cancer survivorship workshop
+LOCATION:Adelaide\, SA
+URL:https://cancersurvivorship.squarespace.com/pre-conference-workshop
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264">
+<defs>
+<radialGradient id="bg"><stop stop-color="#236466"/><stop offset="1" stop-color="#073039"/></radialGradient>
+<radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".18" stop-color="#fff5ae"/><stop offset=".46" stop-color="#ffc154" stop-opacity=".72"/><stop offset="1" stop-color="#f6a340" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffd370" stop-opacity=".27"/><stop offset=".5" stop-color="#ffcf57" stop-opacity=".6"/><stop offset="1" stop-color="#ffc146" stop-opacity=".02"/></linearGradient>
+</defs>
+<rect width="400" height="264" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" font-size="19" fill="white"><path d="M47 149C37 58 120 54 200 57S357 54 353 149C349 219 275 210 200 213S51 219 47 149" fill="#afe0cf" stroke="#cfebe0" stroke-width="3"/>
+<path d="M57 149C51 67 126 64 200 67S347 64 343 149C339 207 273 201 200 203S60 209 57 149" fill="#518d8a"/>
+<path d="M183 153C176 173 85 207 78 148S134 67 163 85Q181 97 177 123Z M217 153C224 173 315 207 322 148S266 67 237 85Q219 97 223 123Z" fill="#17434b" stroke="#7db9b2" stroke-width="2"/>
+<path d="M184 105Q214 83 243 117T245 156Q199 161 184 135Z" fill="#ba8374"/>
+<path d="M183 173C183 153 217 153 217 173L206 188L200 198L194 188Z" fill="#c8dfd3"/><g transform="translate(142 119) rotate(-59)"><path d="M-6 -105H6L28 152H-28Z" fill="url(#beam)"/><path d="M0 -104V-28m-6 -8 6 8 6 -8" stroke="#ffda79" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(142 119) rotate(0)"><path d="M-6 -105H6L28 152H-28Z" fill="url(#beam)"/><path d="M0 -104V-28m-6 -8 6 8 6 -8" stroke="#ffda79" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(142 119) rotate(47)"><path d="M-6 -105H6L28 152H-28Z" fill="url(#beam)"/><path d="M0 -104V-28m-6 -8 6 8 6 -8" stroke="#ffda79" stroke-width="3" fill="none" stroke-linecap="round"/></g><path d="M126 120Q120 108 136 104Q153 96 158 113Q168 130 147 136Q126 139 126 120" fill="#e76648" stroke="#ffefd2" stroke-width="2"/>
+<path d="M158 122L272 149H292" stroke="white" stroke-width="1.5" fill="none"/><text x="298" y="155">Tumour</text><text x="200" y="247" text-anchor="middle">A slice through the chest</text></g></svg>

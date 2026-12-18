@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-0721@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:Breast Cancer Trials · 48th ASM
+LOCATION:Perth\, WA
+URL:https://trog.com.au/health-research-professionals/events/
+END:VEVENT
+END:VCALENDAR

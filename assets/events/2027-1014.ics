@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-1014@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:RANZCR Annual Scientific Meeting
+LOCATION:Gold Coast\, QLD
+URL:https://www.ranzcr.edu.au/events/annual-scientific-meetings/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RadOncVault//Education//EN
+BEGIN:VEVENT
+UID:2027-0305@radoncvault.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Varian · Australasian Oncology Summit
+LOCATION:Brisbane\, QLD
+URL:https://trog.com.au/health-research-professionals/events/
+END:VEVENT
+END:VCALENDAR

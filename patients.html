@@ -1,219 +1,400 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Patients | Dr Rodrigo Diaz MD FRANZCR</title>
-<meta name="description" content="Dr Rodrigo Diaz, Radiation Oncologist. Evidence-Based Radiation Oncology and Artificial Intelligence.">
-<link rel="stylesheet" href="css/style.css">
-
-</head>
-<body class="page-body">
-<nav class="nav">
-  <div class="nav__inner">
-    <a href="index.html" class="nav__brand">
-      <span class="nav__brand-name">Dr Rodrigo Diaz</span>
-      <span class="nav__brand-title">MD, FRANZCR &middot; Radiation Oncologist</span>
-    </a>
-    <button class="nav__toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-    <div class="nav__links">
-      <a href="index.html" class="nav__link">Home</a>
-      <a href="about.html" class="nav__link">About</a>
-      <a href="patients.html" class="nav__link">Patients</a>
-      <a href="professionals.html" class="nav__link">Professionals</a>
-      <a href="ai.html" class="nav__link">AI &amp; RadOnc</a>
-      <a href="contact.html" class="nav__link nav__link--cta">Contact</a>
-    </div>
-  </div>
-</nav>
-
-<div class="page-hero">
-  <div class="container">
-    <span class="page-hero__eyebrow">For Patients</span>
-    <h1 class="page-hero__title">Understanding Radiotherapy</h1>
-    <p class="page-hero__desc">Plain-language information about radiation therapy for cancer: what it is, what to expect, and how to get the most from your care.</p>
-  </div>
+<!doctype html><html lang="en-AU"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" href="assets/site/face0.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face4.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face1.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face2.ttf" as="font" type="font/ttf" crossorigin><link rel="icon" href="assets/site/crosshair.svg"><title>For patients · RadOncVault</title><link rel="stylesheet" href="assets/site/local.css"><link rel="stylesheet" href="assets/site/site.css">
+<link rel="stylesheet" href="assets/site/guide.css"><link rel="stylesheet" href="assets/site/library.css"><script src="assets/site/library.js" defer></script><body id="top"><main><div class="hero">
+<header><a class="brand" href="index.html"><i class="mark"></i>RadOnc<span>Vault</span></a><a class="quick" href="#urgent">Get help</a><button aria-expanded="false" aria-label="Menu" onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='false')"><i></i></button>
+<nav onclick="this.previousElementSibling.setAttribute(&quot;aria-expanded&quot;,&quot;false&quot;)"><a href="#questions">Questions</a><a href="#all-topics">All topics</a><a href="about-rodrigo.html">About</a><a href="about-rodrigo.html#appointments">Appointments</a><a href="#urgent">When to get help <i class="down"></i></a></nav></header>
+<div class="cover">
+<small>For patients &amp; families</small>
+<h1>Your guide to<br><span>radiotherapy</span></h1>
+<p>Find out how treatment works, how to prepare and what to expect at each visit.</p>
+<button type="button" data-library class="launch" aria-haspopup="dialog"><i class="glass"></i>Search the patient guide <kbd>/</kbd></button><a href="#all-topics" class="browse">Browse all topics <i class="go"></i></a>
+</div></div>
+<div class="reader" hidden><a href="#top" class="brand" aria-label="RadOncVault, back to top"><i class="mark"></i>RadOnc<span>Vault</span></a><a class="stageLink readerTop" href="#top" aria-label="Back to top"><i class="back"></i>Top</a><a class="stageLink" href="#all-topics">Topics</a><a class="stageLink" href="#treatment">Stages</a><a class="stageLink" href="#questions" aria-label="Common questions">FAQs</a><button type="button" data-library aria-haspopup="dialog"><i class="glass"></i>Search</button><a href="#urgent">Get help <i class="down"></i></a><div class="progress"></div></div>
+<div class="contents" role="navigation" aria-label="Patient guide shortcuts">
+<a href="#basics">How does it work?<i class="go"></i></a>
+<a href="#prepare">How do I prepare?<i class="go"></i></a>
+<a href="#treatment">What to expect<i class="go"></i></a>
+<a href="#questions">Common questions<i class="go"></i></a>
+<a href="#urgent">I feel unwell<i class="go"></i></a>
 </div>
-
-<section style="background:var(--white)">
-  <div class="container--narrow">
-    <div class="disclaimer">
-      <strong>Important:</strong> The information on this page is general educational information only. It does not replace medical advice from your own treating team. If you have concerns about your symptoms, diagnosis or treatment, please contact your radiation oncologist or cancer care team directly.
-    </div>
-  </div>
-</section>
-
-<section style="background:var(--bg); padding-top:1rem">
-  <div class="container--narrow">
-
-    <div class="section-header">
-      <span class="section-label">Patient Education</span>
-      <h2 class="section-title">Radiotherapy: Common Questions</h2>
-      <p class="section-desc">Select a topic below to read more.</p>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">What is Radiation Therapy? <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>Radiation therapy (also called radiotherapy) uses high-energy X-rays or other types of radiation to treat cancer. The radiation damages the DNA inside cancer cells, preventing them from growing and dividing.</p>
-        <p>Modern radiotherapy is highly targeted. Treatment is carefully planned to deliver a precise dose to the cancer while minimising exposure to surrounding healthy tissue.</p>
-        <p>Radiotherapy can be used:</p>
-        <ul>
-          <li>As the main treatment for some cancers (with or without chemotherapy)</li>
-          <li>Before surgery to shrink a tumour (neoadjuvant)</li>
-          <li>After surgery to reduce the risk of the cancer returning (adjuvant)</li>
-          <li>To relieve symptoms caused by advanced cancer (palliative)</li>
-        </ul>
-        <p>Most radiotherapy is delivered from outside the body (external beam radiotherapy). Some treatments are given internally (brachytherapy), where a radiation source is placed close to or inside the tumour.</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">Your First Consultation <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>Your first appointment is a consultation with your radiation oncologist. Nothing is done to you at this visit. It is purely a discussion.</p>
-        <p><strong>What to bring:</strong> A referral letter from your doctor, your Medicare card, any relevant imaging or scans, and a list of your current medications including any allergies. Consider bringing a family member or friend for support, and write down any questions beforehand.</p>
-        <p><strong>What will happen:</strong> Your radiation oncologist will review your diagnosis, imaging and pathology, explain whether radiotherapy is recommended and why, discuss the goals of treatment (curative, adjuvant or palliative), and outline the likely benefits and possible side effects. You will have the opportunity to ask questions and take time to consider your options before deciding whether to proceed.</p>
-        <p>If you decide to go ahead with radiotherapy, your team will coordinate the next steps from there.</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">Your Radiotherapy Journey: What Happens Next <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>Once you decide to proceed, radiotherapy involves several steps before treatment even begins:</p>
-        <p><strong>1. CT simulation:</strong> A dedicated planning CT scan is taken with you in your exact treatment position. Previous scans cannot be used for this purpose. You may be fitted with an immobilisation device (mask or mould). Small permanent reference marks (tattoos, about the size of a freckle) are placed on your skin. This session takes approximately 30&ndash;45 minutes.</p>
-        <p><strong>2. Treatment planning:</strong> Your radiation oncologist, physicists and dosimetrists design your personalised treatment plan, carefully mapping the tumour and surrounding normal structures. This takes several days and happens behind the scenes.</p>
-        <p><strong>3. Treatment:</strong> Radiotherapy is delivered daily (Monday to Friday). Each session takes approximately 10&ndash;20 minutes, mostly positioning time. The beam itself takes only a few minutes and is completely painless. Radiation therapists leave the room during treatment but monitor you continuously via camera and intercom. Simply raise your hand or call out if you need them.</p>
-        <p><strong>4. On-treatment reviews:</strong> You will see your radiation oncologist or registrar weekly to check for side effects and review your progress.</p>
-        <p><strong>5. Follow-up:</strong> After treatment ends, scheduled appointments monitor your response and manage any lasting effects.</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">Common Side Effects of Radiotherapy <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>Side effects depend on the area of the body being treated, the dose and your individual health. Your radiation oncologist will discuss the specific risks relevant to your treatment before you start.</p>
-        <p><strong>General (applicable to many treatment areas):</strong></p>
-        <ul>
-          <li>Fatigue: very common, usually builds over the course of treatment</li>
-          <li>Skin reactions in the treated area (redness, dryness, peeling)</li>
-        </ul>
-        <p><strong>Side effects vary by treatment site:</strong></p>
-        <ul>
-          <li><em>Head and neck:</em> mouth dryness, sore throat, difficulty swallowing, taste changes</li>
-          <li><em>Chest/lung:</em> cough, shortness of breath, oesophageal irritation (if applicable)</li>
-          <li><em>Breast:</em> skin changes, breast tenderness</li>
-          <li><em>Abdomen/pelvis:</em> nausea, bowel changes, urinary frequency or irritation</li>
-          <li><em>Brain:</em> fatigue, hair loss in the treated area, headaches</li>
-        </ul>
-        <p>Most side effects are temporary and resolve after treatment. Your team will advise you on how to manage them and when to seek help.</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">Questions to Ask Your Radiation Oncologist <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>It is always worth preparing questions before your appointments. Here are some to consider:</p>
-        <ul>
-          <li>Why is radiotherapy being recommended for my cancer?</li>
-          <li>What is the goal of my treatment (cure, control, or symptom relief)?</li>
-          <li>What are the alternatives, and why is this approach preferred?</li>
-          <li>How many treatment sessions will I need, and how long will each one take?</li>
-          <li>What are the most likely side effects for my specific treatment?</li>
-          <li>Are there any long-term or late effects I should know about?</li>
-          <li>Will I be able to work or carry out my normal activities during treatment?</li>
-          <li>Are there clinical trials I might be eligible for?</li>
-          <li>What happens if I decide not to have radiotherapy?</li>
-          <li>Who do I call if I have problems or concerns during treatment?</li>
-        </ul>
-        <p>There are no wrong questions. Your radiation oncology team is there to support you.</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">Radiotherapy: Myths and Facts <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p><strong>Myth: Radiotherapy is always painful.</strong><br>Fact: The radiation beam itself is painless. You cannot feel it during treatment. Some people experience discomfort from positioning, and side effects may cause discomfort over time, but the treatment itself is not painful.</p>
-        <p><strong>Myth: You become radioactive after external beam radiotherapy.</strong><br>Fact: External beam radiotherapy does not make you radioactive. You are safe to be around others, including children, during and after treatment. (Internal treatments such as certain brachytherapy or radioisotope treatments may have specific precautions; your team will advise you.)</p>
-        <p><strong>Myth: Radiotherapy always causes severe side effects.</strong><br>Fact: Side effects vary widely depending on the area treated, the dose and the person. Many people complete radiotherapy with manageable side effects and continue their normal activities. Your team works to minimise side effects through careful planning.</p>
-        <p><strong>Myth: Once cancer has spread, radiotherapy is not useful.</strong><br>Fact: Radiotherapy has an important role in advanced and metastatic cancer. It can effectively relieve pain from bone metastases, treat brain metastases, and in some cases, treat a limited number of metastases with curative intent (e.g., SABR for oligometastatic disease).</p>
-      </div>
-    </div>
-
-    <div class="accordion">
-      <button class="accordion__trigger">AI in Cancer Care: What Patients Should Know <span class="chevron">&#x25BC;</span></button>
-      <div class="accordion__body">
-        <p>Artificial intelligence is increasingly used in cancer care to assist with tasks such as:</p>
-        <ul>
-          <li>Analysing medical images to help identify and measure tumours</li>
-          <li>Assisting with radiotherapy treatment planning</li>
-          <li>Reviewing large amounts of medical literature to support clinical decisions</li>
-          <li>Flagging potential safety issues in complex treatment plans</li>
-        </ul>
-        <p>It is important to understand that AI in medicine acts as a tool to assist your clinical team, not replace it. All treatment decisions are made and reviewed by qualified doctors and health professionals.</p>
-        <p>AI outputs require expert interpretation. Your radiation oncologist remains responsible for your care and is trained to apply AI tools critically and safely.</p>
-        <p>If you have questions about how AI might be used in your care, please ask your treating team. Transparency is important.</p>
-      </div>
-    </div>
-
-    <div style="margin-top:3rem; padding:2rem; background:var(--white); border-radius:var(--radius-lg); border:1px solid var(--border-light); text-align:center">
-      <h3 style="font-family:var(--font-serif); color:var(--navy); margin-bottom:0.5rem">Need More Information?</h3>
-      <p style="font-size:0.9rem; color:var(--text-light); margin-bottom:1.25rem">Your treating cancer care team is always the best source of advice about your individual situation.</p>
-      <div style="display:flex; gap:0.75rem; justify-content:center; flex-wrap:wrap">
-        <a href="https://www.cancer.org.au" target="_blank" class="btn btn--ghost btn--sm">Cancer Council Australia &#8599;</a>
-        <a href="https://www.eviq.org.au/patients-and-carers" target="_blank" class="btn btn--ghost btn--sm">eviQ (Cancer Treatments) &#8599;</a>
-        <a href="https://www.ranzcr.com" target="_blank" class="btn btn--ghost btn--sm">RANZCR &#8599;</a>
-        <a href="https://www.cancer.gov/types" target="_blank" class="btn btn--ghost btn--sm">National Cancer Institute &#8599;</a>
-        <a href="https://www.healthdirect.gov.au/cancer" target="_blank" class="btn btn--ghost btn--sm">Health Direct &#8599;</a>
-        <a href="https://www.genesiscare.com/au/" target="_blank" class="btn btn--ghost btn--sm">GenesisCare &#8599;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="footer__disclaimer">
-      <strong>Disclaimer:</strong> The information on this website is general educational information only and does not replace medical advice from your treating team. If you have concerns about symptoms or your treatment, please contact your treating doctor or cancer care team directly.
-    </div>
-    <div class="footer__inner">
-      <div>
-        <p class="footer__brand-name">Dr Rodrigo Diaz MD, FRANZCR</p>
-        <p class="footer__brand-text">Radiation Oncologist &middot; Rockhampton, QLD<br>Evidence-Based Radiation Oncology and Artificial Intelligence</p>
-      </div>
-      <div>
-        <p class="footer__col-title">Navigation</p>
-        <div class="footer__links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="patients.html">For Patients</a>
-          <a href="professionals.html">For Professionals</a>
-        </div>
-      </div>
-      <div>
-        <p class="footer__col-title">More</p>
-        <div class="footer__links">
-          <a href="ai.html">AI &amp; RadOnc</a>
-          <a href="blog.html">Evidence Review</a>
-          <a href="cv.html">CV</a>
-          <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn &#8599;</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>&copy; 2026 Dr Rodrigo Diaz. All rights reserved.</span>
-      <div class="social-bar"><a href="#" target="_blank" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-<a href="https://x.com/RadoncVault" target="_blank" class="social-icon" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-<a href="#" target="_blank" class="social-icon" aria-label="Youtube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20.06 12 20.06 12 20.06s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="var(--navy-dark)" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
-<a href="#" target="_blank" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg></a>
-<a href="https://www.linkedin.com/in/" target="_blank" class="social-icon" aria-label="Linkedin"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+<section id="basics" aria-labelledby="basics-title">
+<div class="radiation-intro"><div><small>The basics</small>
+<h2 id="basics-title">What is radiation?</h2>
+<p class="definition">Radiation is energy that travels through space. X-rays are one kind of radiation. You can’t see them or feel them.</p>
 </div>
-    </div>
-  </div>
-</footer>
-<script src="js/main.js"></script>
-</body>
-</html>
+<figure><img src="assets/site/hand-xray.jpg" width="1200" height="800" alt="Gold arrows show X-rays crossing the gap from the machine to a hand resting on a flat plate. The picture beside it shows the bones."><figcaption>The gold arrows show where the invisible X-rays travel.</figcaption></figure>
+<div class="explain">
+<p><strong>Imagine you’ve hurt your hand.</strong> The doctor wants to see if a bone is broken. An X-ray machine sends a little energy across the gap to your hand. More of it passes through skin than bone. A plate under your hand picks up what comes through and makes a picture.</p>
+<p><strong>How is radiotherapy different?</strong> An X-ray uses a small dose to make a picture. Radiotherapy can use a much higher, carefully planned dose of X-rays to damage cancer cells.</p>
+</div></div>
+<details class="explainer" id="how-it-works"><summary>How does radiation treat cancer?</summary>
+<div class="beam-steps">
+<figure id="linac"><svg class="machine-view" viewBox="0 0 400 264" role="img" aria-label="A treatment machine above a patient directs an invisible beam towards the chest.">
+<image href="assets/site/treatments.jpg" x="-2" y="-2" width="808" height="539"/>
+<path d="M164 94H187L204 158H147Z" fill="#ffda79" opacity=".45"/>
+<path d="M176 95V134m-6-8 6 8 6-8" stroke="#ffdc79" stroke-width="3" fill="none"/>
+<path d="M223 59H251" stroke="white" stroke-width="2"/><text x="258" y="65" font-family="Arial,sans-serif" font-size="19" fill="white">LINAC</text></svg>
+<figcaption><h3>1. The machine aims</h3><p>A common treatment machine is called a <strong>linear accelerator (LINAC)</strong>. It makes high-energy X-rays and shapes them into a beam. Here, the beam is aimed at a tumour in the chest.</p></figcaption></figure>
+<figure id="photons"><img src="assets/site/beam-path.svg" width="400" height="264" alt="A cross-section of the chest shows three beams entering from different angles and meeting at a lung tumour.">
+<figcaption><h3>2. The beams overlap</h3><p>The machine can move around you. It aims at the same spot from different angles. The tumour gets a high dose where the beams overlap. This helps limit the dose to healthy tissue nearby.</p></figcaption></figure>
+<figure id="dna"><img src="assets/site/cell-damage.svg" width="400" height="264" alt="Inside a cancer cell, the gold arrow shows energy from X-rays reaching the DNA and causing a break.">
+<figcaption><h3>3. Energy damages DNA</h3><p>X-rays carry tiny packets of energy called <strong>photons</strong>. Inside a cell, that energy can break its <strong>DNA</strong>, the instructions it uses to grow. If a cancer cell can’t repair the damage, it stops dividing or dies.</p></figcaption></figure>
+</div>
+<p class="beam-note">The beams are invisible and you won’t feel them. Healthy cells nearby can also be affected, which is why <a href="#effects">side effects</a> can happen.</p>
+</details><details class="explainer" id="compare"><summary>How do cancer treatments differ?</summary>
+<dl><div><dt><span class="treatment-picture" role="img" aria-label="A patient lies on a treatment couch beneath a linear accelerator."></span>Radiotherapy</dt><dd>A machine directs beams at a specific area, such as the place where a tumour was removed.</dd></div><div><dt><span class="treatment-picture" role="img" aria-label="Two surgeons operating under theatre lights."></span>Surgery</dt><dd>A surgeon removes some or all of the cancer in an operation.</dd></div><div><dt><span class="treatment-picture" role="img" aria-label="A patient receiving chemotherapy through a drip."></span>Chemotherapy</dt><dd>Medicines kill cancer cells or slow their growth. They usually travel in the blood to reach cells in many parts of the body.</dd></div><div><dt><span class="treatment-picture" role="img" aria-label="A magnified illustration of an immune cell in teal touching a cancer cell in orange."></span>Immunotherapy</dt><dd>This helps your immune system fight cancer. The illustration shows an immune cell (teal) meeting a cancer cell (orange).</dd></div></dl>
+<p>You may have one treatment or a combination. Ask your doctor, “What is each treatment meant to do for me, and why in this order?”</p>
+</details>
+<a class="jump" href="#treatment">Explore the treatment stages <i class="down"></i></a>
+</section>
+<section id="treatment" aria-labelledby="stagesTitle">
+<div class="stageIntro"><small>Treatment stages</small><h2 id="stagesTitle">What to expect</h2>
+<p>Choose a stage to see what happens and what you can ask your team.</p></div>
+<div class="stagePicker" hidden aria-label="Treatment stages" role="tablist"></div>
+<div class="phase" id="before" data-label="Before"><h3>Before treatment</h3><div class="shortcuts"><a href="#first-visit">First visit</a><a href="#prepare">Preparation</a><a href="#medicines">Medicines</a><a href="#pregnancy">Pregnancy</a><a href="#precision">Stereotactic treatment</a><a href="#mask">Masks</a><a href="#dibh">Breath holds</a></div><div class="stages"><article>
+<img src="assets/site/first-visit-ct.jpg" width="1080" height="720" alt="A radiation oncologist reviews a chest CT scan with his patient.">
+<small>01 &nbsp; / &nbsp; Consultation</small>
+<h3>Meeting your doctor</h3>
+<p>You discuss your diagnosis, scans and priorities. Your doctor may ask a multidisciplinary team (MDT) to review your case before recommending a plan. <a href="#consultation">What happens at the first visit?</a></p>
+</article>
+<article id="guide-deciding-whether-to-go-ahead">
+<img src="assets/site/informed-choice.jpg" width="1080" height="720" alt="A patient taking time to read the information before deciding whether to consent.">
+<small>02 &nbsp; / &nbsp; Informed consent</small>
+<h3>Choosing treatment</h3>
+<p>Your doctor explains the benefits, risks and alternatives, including no radiotherapy. The choice is yours. If you agree, you’ll usually sign a <a href="#consent">consent form</a>. You can change your mind. <a href="#capacity">Who can help me decide?</a></p>
+</article>
+<article>
+<img src="assets/site/stage-1.jpg" alt="A therapist helps a patient get comfortable on the CT scanner bed." width="1080" height="720" decoding="async">
+<small>03 &nbsp; / &nbsp; Planning</small>
+<h3>Your planning scan</h3>
+<p>A CT scan helps your team plan where to aim the radiation. They may use cushions, <a href="#skin-marks">skin marks or surface guidance</a>, or a <a href="#mask">fitted mask</a> to help you stay in the same position each day. <a href="#planning-time">Why does planning take time?</a></p>
+</article></div><a class="phaseNext" href="#during">During treatment <i class="go"></i></a></div>
+<div class="phase" id="during" data-label="During"><h3>During treatment</h3><div class="shortcuts"><a href="#schedule">Treatment days</a><a href="#missed-session">Missed visits</a><a href="#feeling-unwell">Feeling unwell</a><a href="#driving">Driving</a><a href="#effects">Side effects</a><a href="#family">Family contact</a></div><div class="stages"><article>
+<img src="assets/site/positioning.jpg" alt="A radiation therapist checks the position of a patient’s knees before switching on the treatment machine." width="1080" height="720" decoding="async">
+<small>04 &nbsp; / &nbsp; Daily visits</small>
+<h3>Getting into position</h3>
+<p>Your therapists may use <a href="#cbct">X-rays or a cone beam CT</a> to check your position. Small adjustments and repeat images can affect <a href="#visit-time">how long each visit takes</a>. <a href="#feeling-unwell">What if I’m sick?</a></p>
+</article>
+<article id="guide-changes-you-may-notice">
+<img src="assets/site/stage-3.jpg" alt="A patient rests in an armchair at home." width="1080" height="720" decoding="async">
+<small>05 &nbsp; / &nbsp; Side effects</small>
+<h3>Watching for side effects</h3>
+<p>You may feel tired or notice changes to the skin in the treated area. Other symptoms depend on <a href="#effects">which part of your body is treated</a>.</p>
+</article>
+<article>
+<img src="assets/site/stage-4.jpg" alt="A patient makes a diary entry beside a calendar." width="1080" height="720" decoding="async">
+<small>06 &nbsp; / &nbsp; Timing</small>
+<h3>Tracking symptoms</h3>
+<p>Some side effects build gradually and may peak after treatment ends. Use the <a href="assets/site/radiotherapy-planner.pdf#page=5">symptom diary</a> to keep notes. Report changes promptly.</p>
+</article></div><a class="phaseNext" href="#after">After treatment <i class="go"></i></a></div>
+<div class="phase" id="after" data-label="After"><h3>After treatment</h3><div class="shortcuts"><a href="#recovery">Recovery</a><a href="#second-cancer">Long-term risks</a><a href="#after-hours">After-hours help</a><a href="#resources">Support and resources</a></div><div class="stages"><article>
+<img src="assets/site/stage-5.jpg" alt="The patient takes a walk with a companion among eucalyptus trees." width="1080" height="720" decoding="async">
+<small>07 &nbsp; / &nbsp; Self-care</small>
+<h3>Getting support</h3>
+<p>Ask your team what activity is safe for you. A short walk with someone may help with tiredness. Let your team know if you need help with pain, skin care or eating.</p>
+</article>
+<article id="follow-up">
+<img src="assets/site/follow-up-chest-ct.jpg" alt="A patient and her specialist compare two chest CT scans. The lung tumour visible on the left scan is no longer visible on the right." width="1080" height="720" decoding="async">
+<small>08 &nbsp; / &nbsp; Follow-up</small>
+<h3>Your follow-up visit</h3>
+<p>In this illustration, the lung tumour on the first CT scan (left) is no longer visible on the follow-up scan (right). This is one possible result.</p>
+<p>It can take time to see the full effect of treatment. Ask when you’ll have your next check-up, whether you’ll need scans and who will explain the results.</p>
+</article></div><a class="phaseNext" href="#questions">Common questions <i class="go"></i></a></div>
+</section>
+<section id="questions" aria-labelledby="faqHeading">
+<div class="faqIntro"><small>External beam radiotherapy</small><h2 id="faqHeading">Common questions</h2>
+<p>These answers are a general guide. Always follow your treating team’s advice.</p><a href="#all-topics" class="jump">Find more topics <i class="go"></i></a></div>
+<div class="stagePicker" hidden aria-label="Question categories" role="tablist"></div>
+<div class="chapter" id="first-visit" data-label="Your first visit"><div class="answers"><h3>Your first visit</h3>
+<div class="topics"><a href="#prepare">Preparation</a><a href="#medicines">Medicines</a><a href="#suitability">Treatment choices</a></div>
+<details id="consultation"><summary>What happens at my first appointment?</summary>
+<p>You’ll usually meet a <b>radiation oncologist</b>, a doctor who specialises in treating cancer with radiation. You’ll talk about your diagnosis, symptoms, what matters to you and whether radiotherapy could help. Seeing the doctor doesn’t commit you to treatment. <a href="#suitability">Why might my doctor recommend against radiotherapy?</a></p>
+<p>Your doctor reviews your scans and test results. They may need to request images from another hospital, arrange further tests or discuss your case with a <b>multidisciplinary team (MDT)</b>. This brings specialists together to consider your options and the order of treatments. Your doctor will talk through their recommendations with you.</p>
+<p>Before leaving, ask what happens next and when you’ll hear back. A planning CT is a separate step once you’ve decided to go ahead. It may happen on the same day or at a later visit.</p></details>
+<details id="online-advice"><summary>Can I trust “Dr Google” or ChatGPT?</summary>
+<p>It’s natural to look things up after a diagnosis. <b>Bring anything that worries you to your appointment.</b> A link or screenshot can help your doctor explain what applies to you.</p>
+<p><b>“I found a different treatment online. Why?”</b> Two people with the same type of cancer may need different numbers of radiotherapy visits. Their scans, previous treatments and goals can differ. Ask, “I read that five visits might be enough. Would that work for me? What would the trade-offs be?”</p>
+<p><b>When you search Google,</b> check who wrote the page and when it was reviewed. Start with <a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy">Cancer Council</a> or <a href="https://www.eviq.org.au/patients-and-carers">eviQ</a>. A personal story or survival statistic can’t predict what will happen to you.</p>
+<p><b>ChatGPT can help explain words or prepare questions.</b> Try asking, “What does ‘fraction’ mean in radiotherapy? Give me three questions to ask my doctor.” AI can sound confident even when it’s wrong. Check the original sources and keep identifying details, scan images and medical reports out of public chatbots.</p>
+<p>If online advice conflicts with your instructions, contact your treating team before changing medicines, preparation or appointments. For urgent symptoms, <a href="#urgent">get medical help</a> straight away instead of waiting for an online answer.</p>
+<p><a href="https://www.cancer.org/cancer/latest-news/using-chatgpt-and-other-ai-chatbots-for-health-information.html">American Cancer Society guide to AI chatbots <i class="up"></i></a></p>
+</details>
+<details id="consent"><summary>Do I have to agree to radiotherapy?</summary>
+<p><b>No. It’s your decision whether to have radiotherapy.</b> Your doctor should explain the aim of treatment, the likely benefit for you, possible short-term and lasting side effects, and other options. Ask what could happen if you wait or choose no radiotherapy.</p>
+<p>If you decide to go ahead, you’ll usually be asked to sign a consent form. It records what you’ve agreed to. Ask for anything unclear to be explained in your own language and request a copy. You can ask how much time you have to decide or seek a second opinion.</p>
+<p><b>You can change your mind, even after signing.</b> If you want to pause or stop, tell your team straight away so they can discuss what that would mean for you and what other care is available.</p></details>
+<details id="capacity"><summary>Who can help me decide?</summary>
+<p>You can bring someone you trust, request a professional interpreter or ask for information in a format that works for you. Needing help doesn’t take away your right to decide.</p>
+<p><b>Decision-making capacity</b> means being able to understand the choice, remember enough to weigh the options and communicate your decision. It can change over time. Your team should support you to make this particular decision whenever possible.</p>
+<p>If an adult can’t decide even with support, the team checks for any applicable instructions in an <b>advance care directive</b>. If a decision is still needed, they identify who can legally make health decisions under local law, taking account of the person’s wishes and values.</p>
+<p>In Australia, the role and its name vary by state or territory. An enduring guardian or a person appointed under an enduring power of attorney may have this authority. <b>A financial power of attorney alone isn’t enough.</b> Bring any relevant documents and the person’s contact details. If nobody has been appointed, the team can explain who may act under local law.</p>
+<p><a href="https://www.advancecareplanning.org.au/">Advance Care Planning Australia <i class="up"></i></a></p></details>
+<details class="check"><summary><i class="book"></i>My first appointment checklist</summary><div><h4>What to bring</h4>
+            <ul>
+              <li>A list of your medicines, supplements and allergies. Include <a href="#medicines">cancer medicines and methotrexate</a>.</li>
+              <li>Your appointment letter, any requested scans or reports and any advance care directive or health decision-maker documents you have.</li>
+              <li>Your questions, written down or saved on your phone. <a href="assets/site/my-questions.pdf">Print a worksheet for 12 questions and answers (PDF)</a>.</li>
+              <li>A support person if you’d like help remembering the discussion.</li>
+
+            </ul><h4>What to discuss</h4><p><b>If you’re pregnant or think you might be, tell your radiation team immediately, before your planning scan or next treatment.</b> <a href="#pregnancy">Ask about contraception</a> before treatment starts.</p><p>Tell your team before planning if you want to discuss fertility or have an implanted device such as a pacemaker.</p><p>Before you leave, ask <a href="#after-hours">who to call after hours</a>, including weekends and public holidays. Save the number and ask what to do if nobody answers. Check the date of your next visit and what you need to do beforehand.</p></div></details>
+<details><summary>What could radiotherapy do for me?</summary>
+<p>The aim might be to cure the cancer, lower the chance of it coming back, slow its growth or ease a symptom such as pain. Knowing the aim can help you weigh up the benefits and side effects.</p>
+<p>Ask your specialist, “What difference is treatment likely to make for me? What are my other options, and what might happen if I decide against it?”</p></details>
+<details id="guide-can-i-eat-drink-and-take-my-medicines-beforehand"><summary>Can I eat, drink or take my medicines?</summary>
+<p>Check the instructions for <b>this appointment</b>. Some scans require you to go without food. For some treatments you’ll need a comfortably full bladder or an empty bowel so nearby organs are in a similar position each day.</p>
+<p>If anything is unclear, call before changing your meals, fluids or medicines. If you couldn’t follow the instructions, tell the team when you arrive. They can work out what to do next. <a href="#prepare">Check what to ask before treatment</a>.</p></details>
+<details><summary>What happens at the planning CT?</summary>
+<p>You lie on a scanning table in the position you’ll use for treatment. Your team may use cushions to support you. For some treatments to the brain, head or neck, they make a <a href="#mask">radiotherapy mask</a>. This is a light plastic mesh shaped to fit your face. It helps keep your head in the same position each day, and you can breathe through it. Tell them if you feel anxious or uncomfortable so they can help before the scan.</p>
+<p>If you need a full bladder or an empty bowel, ask for the exact steps and timing in writing. Instructions differ between people. <a href="https://www.eviq.org.au/getmedia/668f49cd-a3b6-47f7-bc90-e54f90fa8e7e/3367-Radiation-therapy-simulation-planning-V-7.pdf.aspx?ext=.pdf">Read eviQ’s planning guide (PDF)</a>.</p></details>
+<details id="skin-marks"><summary>Will I need a tattoo for radiotherapy?</summary>
+<p>It depends on your treatment and your centre. At your planning scan, the team may use temporary pen marks or ask your permission to make tiny permanent dots on your skin. These dots are called tattoos. They help the team line you up in the same position at each visit.</p>
+<p>Some centres use <b>surface-guided radiotherapy (SGRT)</b>. Cameras make a 3D map of the outside of your body. The team compares it with your position at the planning scan. For some treatments, this means you won’t need tattoos.</p>
+<p>If you’re worried about permanent marks, ask before your scan, “Can we do my treatment without tattoos?”</p></details>
+<details id="planning-time"><summary>Why is there a wait after my planning scan?</summary>
+<p><b>Planning can take several days and sometimes a few weeks.</b> Your start date depends on how urgently you need treatment and how complex the plan is. Urgent treatment can start sooner.</p>
+<p>On your planning scan, your radiation oncologist outlines the area to treat and the nearby organs to protect. The team calculates where the dose will go, adjusts the beams and checks the plan before treatment starts.</p>
+<p><b>Peer review</b> means another radiation oncologist checks the areas marked on your scans. If changes are needed, the team may need to update and recheck the plan.</p>
+<p>Sometimes your case also goes to a <b>multidisciplinary meeting (MDM)</b>. Specialists from different fields review your results together and recommend which treatments to offer and in what order. Your doctor will discuss those recommendations with you.</p>
+<p>Before you leave, ask when to expect a start date and who to call if you haven’t heard by then. If your symptoms get worse while you’re waiting, contact your team promptly.</p></details>
+</div><figure><img src="assets/site/consultation.jpg" width="1200" height="800" alt="A patient with a notebook talking with a nurse."><figcaption><small>01</small><div><h4>Your first conversation</h4><p>Bring your questions. Start with the one you most want answered.</p></div></figcaption></figure></div>
+<div class="chapter" id="treatment-days" data-label="Treatment days"><div class="answers"><h3>On treatment days</h3>
+<div class="topics"><a href="#urgent">When to get help</a><a href="#family">Family contact</a><a href="#techniques">Masks and breath holds</a></div>
+<p class="driveNote"><b>If you don’t feel well, do not drive.</b> <a href="#driving">Can I drive myself to treatment?</a></p>
+<details id="schedule"><summary>Will I have treatment on weekends or public holidays?</summary>
+<p>Most courses run Monday to Friday, usually with weekends and public holidays off. <b>Check your own appointment list before making plans.</b> If a date looks unclear, call your centre to confirm.</p>
+<p>Splitting treatment into sessions gives healthy tissue time to recover between doses. Your doctor takes planned breaks into account. The exact days also depend on how your centre schedules treatment.</p>
+<p>Some courses need treatment on consecutive days, including weekends or public holidays. Your team may also book a weekend session to keep your course on schedule after an interruption.</p></details>
+<details id="feeling-unwell"><summary>Can I still have radiotherapy with a cold, flu or COVID-19?</summary>
+<p><b>Call your treatment centre as soon as you feel unwell, before you travel in.</b> If you don’t feel well, <a href="#driving">do not drive</a>. Tell them when your symptoms started, your temperature if you know it and any test results. Call even if you haven’t tested yet.</p>
+<p><b>You may still be able to have treatment.</b> A mild cold or a positive COVID-19 test doesn’t automatically mean you’ll miss a session. If you’re well enough and the team can treat you safely, they may change your appointment time, ask you to wear a mask or arrange a separate place to wait.</p>
+<p><b>Sometimes a short break is safer.</b> If you’re too unwell to lie still or need treatment for an infection, your radiation oncologist may recommend postponing a session. Ask when to return and whether you’ll need to make it up. Check with your team before coming in or skipping a visit.</p>
+<p>If you’re having chemotherapy and feel unwell, contact your cancer team immediately, even without a fever. If your temperature is <b>38°C or higher</b> or you can’t reach the team, seek urgent medical care. For difficulty breathing, call <a href="tel:000">000</a> in Australia. <a href="#urgent">When to get help</a></p>
+</details>
+<details id="missed-session"><summary>What if I miss a session?</summary>
+<p><b>Try to attend every scheduled session.</b> If you <a href="#feeling-unwell">feel unwell</a>, can’t get there or have already missed a visit, call your treatment centre as soon as possible. Tell them how you’re feeling so they can advise you safely. For <a href="#urgent">urgent symptoms</a>, seek help straight away.</p>
+<p>For some fast-growing tumours, an unplanned gap that makes the course longer can give remaining cancer cells more time to multiply. This can make the cancer harder to control. <b>Missing one session doesn’t mean your treatment has failed.</b></p>
+<p>Your team may be able to make up a session or adjust the schedule. Ask your radiation oncologist, “How important is the timing for my cancer, and when should I come back?” Sometimes a break is medically necessary. Follow your team’s advice.</p>
+<p>If travel is the problem, ask about transport or accommodation. Cancer Council can help you find local support on <a href="tel:131120">13 11 20</a>.</p></details>
+<details id="visit-time"><summary>Why do some treatment visits take longer?</summary>
+<p>Many sessions take about <b>10 to 40 minutes</b> in the treatment room. The radiation itself usually takes just a few minutes. The rest of the time goes into positioning you, checking images and making small adjustments. Some treatments need longer appointments.</p>
+<p>Even on the same treatment plan, one day may take longer than another. For example, if your bladder is less full than at planning, you may need to wait and have another image taken. Extra checks alone don’t mean something is wrong. If you’re arranging a lift or time off work, ask about waiting time, preparation and any extra appointments with the nurse or doctor.</p></details>
+<details id="cbct"><summary>Why do I need X-rays before treatment?</summary>
+<p>Even if you lie in exactly the same position, organs inside your body can move a little from day to day. Your therapists may take X-rays or a short scan while you’re on the treatment bed. This is called <b>image-guided radiotherapy (IGRT)</b>.</p>
+<p>For a <b>cone beam CT (CBCT)</b>, the machine rotates around you and takes a series of X-ray images from different angles. A computer combines them into a 3D view. These images usually use a small radiation dose compared with your treatment.</p>
+<p>Your therapists compare today’s images with your planning scan. You may feel the bed move slightly as they line you up. Sometimes they repeat the check before switching on the treatment beam. These images help guide the beam. Separate follow-up tests may be needed to see how well treatment worked.</p></details>
+<details id="pause"><summary>What if I panic, cough or need to move?</summary>
+<p><b>Tell your therapist if you’re in pain or feeling anxious.</b> Before treatment starts, agree on a signal you can use if you need to cough, move or take a break.</p>
+<p>Your therapists can see and hear you from the next room. Use your signal or speak up so they can pause the machine and help you get comfortable again. <a href="#positioning">What if I can’t lie flat or feel at risk of falling?</a></p><p>For some head or neck treatments, a <a href="#mask">fitted mesh mask</a> holds your head still. If that worries you, ask to see it and practise wearing it before treatment.</p></details>
+<details><summary>Can I hug my children or sleep next to my partner?</summary>
+<p><b>Yes, after external beam radiotherapy.</b> The machine sends radiation from outside your body. Once it switches off, you carry no radiation home. You can be close to children and pregnant people. <a href="#pregnancy">What if I’m the one who might be pregnant?</a></p>
+<p>If your treatment involves radioactive seeds, capsules or injections, different precautions may apply. <a href="#family">Read about close contact at home</a>.</p></details>
+
+</div><figure><img src="assets/site/treatment-room.jpg" width="1200" height="800" alt="A linear accelerator with a treatment bed beneath its curved arm."><figcaption><small>02</small><div><h4>Inside the treatment room</h4><p>The bed helps the team position you. The machine can move around you while you lie still.</p></div></figcaption></figure></div>
+<div class="chapter" id="recovery" data-label="Side effects &amp; recovery"><div class="answers"><h3>Side effects and recovery</h3>
+<div class="topics"><a href="#effects">Side effects by area</a><a href="#urgent">When to get help</a><a href="#follow-up">Follow-up visit</a></div>
+<details id="guide-how-do-i-know-which-side-effects-to-expect"><summary>Which side effects might I have?</summary>
+<p>The area being treated matters. For example, treatment near your throat may make swallowing sore. Treatment to your pelvis may change how often you need the toilet. You may feel tired even if the treatment area is small.</p>
+<p>Ask, “Which changes are most likely for me, when might they start and what can I do about them?” <a href="#effects">Check the area being treated</a> and ask your team for advice specific to you.</p></details>
+<details><summary>Which symptoms need urgent attention?</summary><p><a href="#urgent">See when to get help</a> for emergency signs, urgent symptoms and options when your team is unavailable.</p></details>
+<details id="guide-why-do-i-feel-worse-now-that-treatment-has-finished"><summary>Why do I feel worse after treatment?</summary>
+<p>Some side effects build up during treatment and can be strongest in the first couple of weeks afterwards. Many then ease gradually. Tell your team about worsening symptoms so they can check the cause and offer relief.</p>
+<p>Before your last visit, ask who to contact while you recover and when you’ll next see your specialist. Report new symptoms even if your next check-up is months away.</p></details>
+<a class="riskShortcut" href="#second-cancer">Can radiotherapy cause another cancer? <i class="down"></i></a>
+<details><summary>How will I know if treatment worked?</summary>
+<p>Feeling tired or having very few side effects won’t tell you how well treatment worked. Your specialist checks progress against the goal you agreed on. For pain relief, they may ask what you can now do more comfortably. For other goals, you may need an examination, blood tests or a scan.</p>
+<p>Ask, “What will you check, when will you check it and who will explain the results to me?”</p></details>
+<p class="sources">Further guidance from <a href="https://www.cancercouncil.com.au/wp-content/uploads/2026/03/Understanding-Radiation-Therapy-2026.pdf">Cancer Council (PDF)</a> and <a href="https://www.eviq.org.au/patients-and-carers">eviQ</a>.</p></div><figure><img src="assets/site/recovery.jpg" width="1200" height="800" alt="A patient calling her care team from home with a notebook nearby."><figcaption><small>03</small><div><h4>Calling from home</h4><p>Have your notes handy. Tell the team what changed, when it started and how it affects your day.</p></div></figcaption></figure></div>
+<div class="questionReturn" hidden>
+<div class="returnHeading"><h3>Explore more questions</h3><a href="#top">Back to top <i class="back"></i></a></div>
+<div class="returnPicker" role="group" aria-label="Jump to a question category"></div>
+</div>
+</section>
+<div class="guideEnd"><a href="#all-topics">Browse all topics <i class="go"></i></a><a href="#resources">Planners and support <i class="book"></i></a><p>In an emergency in Australia, <a href="tel:000">call 000</a>.</p></div>
+<section data-topic id="all-topics"><div><small>Patient guide</small><h2>All topics</h2></div>
+<div class="topicList"><a href="#basics">How radiation works</a><a href="#treatment">Treatment stages</a><a href="#first-visit">First visit questions</a><a href="#treatment-days">Treatment day questions</a><a href="#recovery">Side effects and recovery</a><a href="#follow-up">Follow-up visits</a><a href="#prepare">Preparing for treatment</a><a href="#effects">Side effects by area</a><a href="#medicines">Medicines and other treatments</a><a href="#driving">Driving to treatment</a><a href="#pregnancy">Pregnancy</a><a href="#family">Close contact with family</a><a href="#suitability">Is radiotherapy right for me?</a><a href="#techniques">Masks and breath holds</a><a href="#precision">Stereotactic radiotherapy</a><a href="#second-cancer">Risk of a second cancer</a><a href="#after-hours">After-hours help</a><a href="#resources">Planners and support</a></div></section>
+<section data-topic id="family" aria-labelledby="family-title">
+<div class="answers"><small>At home with family</small>
+<h2 id="family-title">Can I hug my grandchildren?</h2>
+<p><b>Yes. You don’t need to isolate after external beam radiotherapy.</b> The machine directs radiation at you from outside your body. Once it switches off, you aren’t radioactive.</p>
+<p>You can cuddle a baby, sit beside someone who’s pregnant or share a bed with your partner as soon as you get home.</p>
+<p class="other">If you also have radioactive seeds, capsules or injections, ask your team whether you need to limit close contact and for how long.</p>
+<a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy/external-beam-radiation-therapy-ebrt">Cancer Council’s guide to external beam treatment <i class="up"></i></a></div>
+<img src="assets/site/family.jpg" width="1300" height="866" alt="A grandmother cuddles her two grandchildren on the sofa.">
+</section>
+<section data-topic id="pregnancy" aria-labelledby="pregnancy-title">
+<div><small>Before and during radiotherapy</small><h2 id="pregnancy-title">Pregnancy and radiotherapy</h2><p>This advice is for the person receiving radiation. It’s safe to be near someone who has just had external beam radiotherapy.</p></div>
+<div class="answers"><p class="notify"><b>If you’re pregnant or think you might be, contact your radiation oncology team immediately.</b> Tell them before your planning scan or next treatment, even if you’re unsure. Don’t wait for your next check-up.</p>
+<details><summary>What if the beam is aimed elsewhere?</summary><p>Even when the beam is aimed elsewhere, some radiation can scatter and reach a developing baby. The risk depends on the dose and the stage of pregnancy. If you’ve already had treatment, tell your team when you think the pregnancy began so they can assess the exposure and discuss the next steps with you.</p></details>
+<h3>How can I prevent pregnancy?</h3>
+<p>If you can become pregnant, use effective contraception throughout radiotherapy. Before treatment starts, ask your doctor which method is suitable for you and how long to continue afterwards.</p>
+<a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy/side-effects">Cancer Council guidance on fertility and contraception <i class="up"></i></a></div>
+</section>
+<section data-topic id="urgent" aria-labelledby="helpTitle"><div><small>Australian contact numbers</small><h2 id="helpTitle">When to get help</h2></div>
+<div class="answers">
+<div class="emergency"><h3>Emergency · Call <a href="tel:000">000</a></h3><p><b>If you’re seriously unwell or getting worse quickly, call 000 immediately and ask for an ambulance.</b> This includes difficulty breathing, severe chest pain, a first seizure, collapse or uncontrolled bleeding. Don’t wait for a callback or drive yourself.</p></div>
+<h3>Get urgent medical care now</h3>
+<p>Contact your cancer team immediately or go to the nearest emergency department if you can’t keep fluids down, can’t pass urine, or have a temperature of <b>38°C or higher while on chemotherapy</b>. Follow any lower threshold your team gave you. Don’t wait for a callback if you can’t reach them.</p>
+<div class="helpLinks"><p>Follow your cancer team’s emergency plan. Save their contact details in your phone and share them with someone you trust.</p><a class="jump" href="#after-hours">Who to call after hours <i class="down"></i></a><br><a class="jump" href="#effects">Side effects by treatment area <i class="down"></i></a></div>
+<div id="after-hours">
+<h3>Who can I call after hours?</h3>
+<p><b>Ask your team before your first treatment.</b> “If I feel unwell tonight, on a weekend or on a public holiday, what number should I call? What should I do if no one answers?”</p>
+<p>Some centres give you a dedicated after-hours number. Others may ask you to call the hospital switchboard and ask for the oncology team on call. Depending on the centre, a nurse or doctor may advise you or contact the radiation oncologist on call.</p>
+<p>When you call, say where you’re having treatment, when you last had radiotherapy, what symptoms you have and when they started. Mention any chemotherapy or other cancer medicines.</p>
+<p><b>If you need urgent care and can’t reach your team, go to the nearest emergency department.</b> In an emergency, call <a href="tel:000">000</a> immediately. For non-emergency advice, you can speak to a nurse 24 hours a day on <a href="tel:1800022222">healthdirect 1800 022 222</a>.</p>
+</div>
+<h3>Cold, flu or COVID-19?</h3>
+<p>Call your centre before travelling in, even if symptoms are mild. <a href="#feeling-unwell">Ask whether treatment can go ahead</a>. If you’re having chemotherapy and feel unwell, call your cancer team immediately, even without a fever.</p>
+<h3>Call your team today</h3>
+<p>Report new or worsening symptoms such as painful swallowing, blistering skin or pain that isn’t controlled. Tell them what changed, when it began and how it affects eating, drinking or daily activities.</p>
+</div></section><section data-topic id="suitability" aria-labelledby="suitability-title">
+<div><small>Treatment decisions</small><h2 id="suitability-title">Is radiotherapy right for me?</h2>
+<p>A delay doesn’t always mean your treatment plan has changed. Ask your doctor, “Do we need to wait, or would another treatment be better for me?”</p>
+<p class="nextStep">If a session is postponed, ask what needs to change, when you’ll be reassessed and who to call if you feel worse.</p></div>
+<div class="answers">
+<details><summary>How does my doctor decide?</summary><p>Your radiation oncologist looks at your scans, the type and extent of your cancer, your overall health and what you want treatment to achieve.</p>
+<p>Sometimes there’s no clear benefit from treating a particular area. For example, after surgery the chance of cancer returning there may already be very low. If the likely benefit is too small to justify the side effects, your doctor may suggest monitoring, a different treatment or care to relieve symptoms.</p></details>
+<h3>Is it safe to have treatment today?</h3>
+<p>If you’re very unwell, your team may need to assess you and treat the cause first. They may postpone a session even if radiotherapy is still part of your plan. If you’re seriously unwell or getting worse quickly, <a href="tel:000">call 000 for an ambulance</a> in Australia.</p>
+<details id="positioning"><summary>What if I can’t lie flat or keep still?</summary>
+<p><b>Tell your team before your appointment</b> if lying flat is difficult, you’re in pain, you feel restless or you need help getting onto the treatment bed. They may be able to adjust your supports, help with symptoms or assess a different position.</p>
+<p>Movement can shift the area being treated. If you can’t stay in the planned position or there’s a risk you could fall, the therapists may pause or delay treatment until it’s safe.</p>
+<p>If you feel unsteady on the bed, call out or use your agreed signal. <b>Wait for staff to help you down.</b> Don’t try to climb off by yourself.</p></details>
+<details id="radiation-sensitivity"><summary>Can an inherited condition make radiation unsafe?</summary>
+<p><b>Tell your doctor before your planning scan</b> if you have an inherited condition that affects DNA repair. Bring a copy of your genetic test results if you have one. Some rare conditions make healthy cells unusually sensitive to radiation.</p>
+<p><b>Ataxia-telangiectasia (A-T).</b> Radiotherapy can cause severe harm in people with this condition and should be avoided. Carrying a change in just one copy of the ATM gene is different. That result alone does not rule out radiotherapy.</p>
+<p><b>Nijmegen breakage syndrome.</b> Standard radiation doses can cause severe injury to healthy tissue. Your specialists need to review alternatives and whether any modified treatment could be safe.</p>
+<p><b>Li-Fraumeni syndrome.</b> The concern is a higher risk of a <a href="#second-cancer">new cancer later in life</a>. If another treatment is likely to work just as well, your team will usually try to avoid radiation. If radiotherapy offers an important benefit, they’ll discuss the balance with you.</p>
+<p>Other conditions, including <a href="#autoimmune">scleroderma and lupus</a>, can increase side effects. Your doctor will assess your individual risk.</p></details>
+</div></section>
+<section data-topic id="medicines"><div><small>Before your planning scan</small><h2>Medicines and other treatments</h2>
+<p><b>Tell your radiation team about all current, recent and planned cancer treatments, even tablets you take at home.</b> Tell the team prescribing them when your radiotherapy starts and ends.</p>
+<p>Tell your team about <a href="#radiation-sensitivity">inherited conditions that affect radiation risk</a>. Bring a medicines list or photos of the labels. Include the dose, the last and next treatment dates, any supplements and a contact for your prescriber.</p>
+<p class="safety">Ask both teams to confirm the plan in writing. If instructions differ, call before your next dose. Don’t stop, restart or change a medicine on your own.</p>
+</div><div class="answers">
+<details><summary>Can I have both treatments at once?</summary>
+<p>Sometimes, yes. Medicines that travel through your body are called <b>systemic therapy</b>. They include chemotherapy, immunotherapy, targeted therapy and hormone therapy. Tell your team about tablets, injections and infusions, even if another hospital gives them.</p>
+<p>Some combinations are deliberate. Certain chemotherapy drugs help radiation work better. Some hormone treatments can continue during radiotherapy. Other medicines may need a change in timing or a planned pause. Your teams should explain what to continue, what to pause and when to restart.</p></details>
+<details><summary>How can treatments interact?</summary>
+<p>Some medicines make healthy tissue more sensitive to radiation. For example, combining chemotherapy with radiation to the head and neck can make mouth sores and painful swallowing more severe. With some targeted therapies and immunotherapies, the risks depend on the drug, the timing and the area being treated.</p>
+<p>Occasionally, a new cancer medicine can cause inflammation in an area treated with radiation in the past. Tell your team promptly if you notice a new rash, burning or blisters there. This is called <a href="https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/hair-skin-and-nails/1816-radiation-recall">radiation recall</a>.</p></details>
+<details id="methotrexate"><summary>What if I take methotrexate?</summary>
+<p><b>Tell your team even if you take it only once a week for arthritis, psoriasis or another condition.</b> Bring the dose, the day you take it and the reason you take it.</p>
+<p>Taking methotrexate with radiation can increase the risk of injury to soft tissues or bone. The risk depends on your treatment. Your radiation oncologist and prescriber should review your situation together. Ask for specific instructions before your next dose.</p></details>
+<details id="autoimmune"><summary>Does an autoimmune condition matter?</summary>
+<p>Yes. Tell your team which condition you have, when it last flared, which organs it affects and what medicines you take. Some conditions, especially systemic sclerosis (scleroderma) and lupus, can increase the chance of more severe or longer-lasting side effects, including tissue stiffening or scarring.</p>
+<p>This doesn’t automatically rule out radiotherapy. Your team may consult your specialist, adjust the plan or arrange closer follow-up.</p></details>
+<details><summary>What else can increase side effects?</summary>
+<p>Tell your team about any previous radiation, particularly near the same area. If possible, bring the name of the centre and the year so they can request your old plan.</p>
+<p>If your pelvis will be treated, mention Crohn’s disease or ulcerative colitis, especially any recent flare. These conditions can affect how the team protects your bowel and monitors symptoms.</p></details>
+</div></section>
+<section data-topic id="prepare"><div><small>Before you come in</small><h2>How should I prepare?</h2><p>Check the instructions for your planning scan and each treatment separately. Ask for a written plan if you’re unsure.</p>
+<a class="jump" href="assets/site/radiotherapy-planner.pdf#page=4">Write down my instructions <i class="book"></i></a></div>
+<div class="answers">
+<p class="notify"><b>Pregnant or possibly pregnant?</b> Tell your radiation team immediately, before your planning scan or next treatment. <a href="#pregnancy">Pregnancy and contraception</a></p>
+<details><summary>Do I need to fast?</summary><p>For some treatments to the stomach or upper abdomen, you may need to stop eating beforehand so your stomach is a similar size at each visit. Don’t fast unless your team asks you to.</p><p>Ask when to stop eating, what you can drink and how to take your medicines. If you have diabetes, arrange a plan with your team before fasting. Don’t change your medicines on your own.</p></details>
+<details><summary>How full should my bladder be?</summary><p>Some pelvic treatments need a comfortably full bladder. Others need an empty one. Ask when to empty your bladder, how much to drink and when to start. Tell the team if you have a fluid restriction or are struggling to hold on.</p></details>
+<details><summary>Do I need to empty my bowel or change my diet?</summary><p>For some pelvic treatments, gas or stool in the rectum can change the position of nearby organs. Ask if you need to empty your bowel before each visit. Tell your team if you have constipation, diarrhoea or trouble following the plan.</p><p>Don’t start an enema, laxative or restrictive diet just for treatment unless advised. If eating is difficult or you’re losing weight, ask to see a dietitian. <a href="https://www.eviq.org.au/getmedia/81f1b35c-a459-4f47-80b7-7c4244543444/4169-Preparing-your-bladder-bowel-for-pelvic-radiation-therapy-V1.pdf.aspx?ext=.pdf">Bladder and bowel guide (PDF)</a></p></details>
+<details id="guide-is-it-worth-stopping-smoking-now"><summary>Will stopping smoking help?</summary><p>Yes. Smoking can make side effects worse and affect how well treatment works. You can ask for help before or during treatment. Talk to your team or call <a href="tel:137848">Quitline on 13 78 48</a> for support.</p></details>
+<details id="driving"><summary>Can I drive to treatment and back?</summary>
+<p><b>If you don’t feel well, do not drive.</b> If you’re at home, call your treatment centre and arrange a lift. If you feel unwell after treatment, tell staff before you leave so they can assess you and help you get home safely.</p>
+<p>Many people can keep driving when side effects are mild. <b>Check with your radiation oncologist before driving to treatment.</b> It depends on the area being treated, your symptoms and your medicines.</p>
+<p>Check how you feel before each trip, including the journey home. Tiredness can build up over time. Don’t drive if you feel sleepy or dizzy, have trouble concentrating, notice changes in your vision or have taken medicine that makes driving unsafe.</p>
+<p><b>Brain tumour or radiotherapy to the brain?</b> Even if you feel well, arrange a lift until your radiation oncologist confirms it’s safe to drive and you meet any licensing requirements. Ask whether you need to notify your state or territory licensing authority. <a href="https://www.cancersa.org.au/about-cancer/types-of-cancer/brain-tumours">Cancer Council guidance on brain tumours and driving</a></p></details>
+<p class="sources"><a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy/preparing-for-radiation-therapy">Cancer Council’s preparation guide <i class="up"></i></a></p>
+</div></section>
+<section data-topic id="techniques" aria-labelledby="techTitle">
+<div class="techHeading"><small>Treatment techniques</small><h2 id="techTitle">Masks and breath holds</h2><p>Your team will explain which steps apply to you and help you practise before treatment.</p></div>
+<div class="techGrid">
+<div class="answers" id="mask">
+<h3>What is a radiotherapy mask?</h3>
+<p>It’s a light mesh shell made to fit you. For some treatments to the brain, head or neck, it keeps your head in the same position each day so the radiation goes where it’s planned.</p>
+<details class="techMore"><summary>How is the mask fitted?</summary><figure class="example"><img src="assets/site/thermoplastic-mask.jpg" width="1240" height="826" alt="An empty white thermoplastic mesh mask shaped to fit the head, neck and shoulders."><figcaption>Example of a head and neck mask. The mesh covers the face, with small holes for breathing.</figcaption></figure>
+<p>Your therapist warms a plastic mesh called thermoplastic. They gently mould the softened mesh over your face. As it cools, it holds its shape. The frame clips to the treatment bed.</p>
+<p><b>What if I feel anxious?</b> The close fit can feel restrictive. Tell your therapist before fitting if enclosed spaces worry you. Agree on a signal to pause, and let them know if the mask hurts.</p>
+<a href="https://www.macmillan.org.uk/cancer-information-and-support/treatment/types-of-treatment/radiotherapy/masks-for-radiotherapy">How a mask is made · Macmillan <i class="up"></i></a>
+</details></div>
+<div class="answers" id="dibh">
+<h3>Why might I need to hold my breath?</h3>
+<p>For some treatments, your therapist asks you to take a deep breath and hold it briefly. This is called <b>deep inspiration breath hold (DIBH)</b>. You practise it at your planning appointment.</p>
+<details class="techMore"><summary>How does a breath hold protect my heart?</summary><figure class="example"><img src="assets/site/breath-hold.jpg" width="1080" height="720" alt="A patient practises holding a deep breath on the treatment couch with her arms supported above her head."><figcaption>One way to practise a breath hold. Your therapist will help you find the right position for your treatment.</figcaption></figure>
+<p>As your lungs fill, the space between your heart and chest wall can increase. This can reduce the dose to your heart, especially during treatment to the left breast or chest wall.</p>
+<p><b>What if I need to breathe?</b> Breathe normally and tell your team. You’ll have breaks between short holds. Your therapists can pause treatment, help you try again or discuss another approach.</p>
+<a href="https://www.cancer.org.au/iheard/can-radiation-treatment-for-breast-cancer-cause-heart-problems">How breath hold protects the heart <i class="up"></i></a>
+</details></div></div></section>
+<section data-topic id="precision"><div><small>Focused treatment</small><h2>Stereotactic radiotherapy</h2></div><div class="answers">
+<details open><summary>What is stereotactic radiotherapy?</summary><p>It uses detailed scans and precise positioning to focus radiation on a small, well-defined target, often in one or a few visits. Allow time for careful checks at each visit.</p><p>For the brain, you may hear <b>stereotactic radiosurgery (SRS)</b>. Despite the name, there’s no surgical cut. For other parts of the body, the terms <b>SBRT</b> and <b>SABR</b> describe stereotactic body treatment. <a href="https://www.targetingcancer.com.au/radiation-therapy/stereotactic-ablative-radiotherapy-sabr/">Read about stereotactic treatment</a></p></details>
+<details><summary>What are CyberKnife and Gamma Knife?</summary><p>These are names of machines that deliver focused radiation. Neither uses a blade. Gamma Knife is mainly used for targets in the head. CyberKnife uses a robotic arm and can treat areas in the head or body.</p><p>Other machines can also deliver stereotactic radiotherapy. Ask why your team recommends a particular approach and whether you’ll need a fitted mask, a head frame or another support.</p></details>
+</div></section>
+<section data-topic id="effects"><div><small>Side effects and care</small><h2>Side effects by treatment area</h2><p>Choose the part of your body receiving radiation. Your side effects depend on your treatment plan. Ask your team for a guide if your area isn’t listed.</p><p class="riskLink"><a href="#second-cancer">Can radiation cause a second cancer?</a></p>
+<a class="jump" href="#urgent">When to get medical help <i class="back"></i></a></div><div class="answers"><details><summary>Breast or chest wall</summary><p>The skin may darken, redden or feel tender, especially in folds or under the breast. Ask your nurse to check any peeling or moist skin and help you choose a dressing.</p><p><a href="https://connect.cancer.org.au/cancer-information/types-of-cancer/breast-cancer/treatment/radiation-therapy">Breast treatment guide <i class="up"></i></a></p></details>
+<details><summary>Prostate</summary><p>You may need to pass urine more often or notice burning. Tell your team about changes today. If passing urine becomes difficult or you can’t go, contact them immediately or go to an emergency department.</p><p><a href="https://www.eviq.org.au/radiation-oncology/urogenital/prostate/3657-prostate-adenocarcinoma-definitive-ebrt-prost/patient-information">eviQ example for prostate and lymph node treatment <i class="up"></i></a></p></details>
+<details><summary>Lung or chest</summary><p>You may develop a cough, heartburn or pain when swallowing. Report a new or worsening cough promptly, even after treatment ends. If you have difficulty breathing, call 000.</p><p><a href="https://connect.cancer.org.au/cancer-information/types-of-cancer/lung-cancer/treatment/radiation-therapy">Lung treatment guide <i class="up"></i></a></p></details>
+<details><summary>Brain</summary><p><b>Brain tumour or radiotherapy to the brain?</b> Arrange a lift until your radiation oncologist confirms it’s safe to drive and you meet any licensing requirements. <a href="#driving">Read the driving advice</a>.</p><p>You may feel tired or lose hair in the treated area. Seek urgent medical assessment for new or worsening headaches, vomiting or unusual drowsiness. Call 000 for a first seizure, sudden weakness or loss of consciousness.</p><p><a href="https://connect.cancer.org.au/cancer-information/types-of-cancer/brain-tumours/treatment/radiation-therapy">Brain treatment guide <i class="up"></i></a></p></details>
+<details><summary>Head and neck</summary><p>Dry mouth, altered taste and painful swallowing can make meals difficult. Ask early about dental care, a dietitian and a speech pathologist. If you cough or choke when drinking, contact your team urgently.</p></details>
+<details><summary>Pelvis, bowel or bladder</summary><p>You may have loose stools, need the toilet urgently or notice bladder irritation. Tell your team how often you’re going and whether you see blood. Ask before changing your diet or taking medicines for diarrhoea. Ask about sexual health and fertility before treatment begins.</p></details>
+<h3>Looking after yourself at home</h3>
+<details><summary>How do I care for my skin?</summary><p>Wash gently with lukewarm water and pat dry. Avoid rubbing the area. Ask which moisturiser to use and when to apply it. Tell your nurse about cracks, blisters or peeling.</p><p><a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy/side-effects">Cancer Council skin care guide</a></p></details>
+<details><summary>What can I do about tiredness?</summary><p>Plan important tasks for the part of the day when you have more energy. Accept help with meals and travel. If your team says it’s safe, try gentle activity such as a short walk. Report sudden or worsening tiredness.</p><p><a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy/side-effects">Managing fatigue</a></p></details>
+<details><summary>What if eating is difficult?</summary><p>If swallowing is safe but your appetite is low, try smaller meals more often. Ask for help with nausea or mouth pain and request a dietitian if you’re losing weight. If swallowing is difficult, ask your team which foods and drinks are safe for you.</p></details></div></section><section data-topic id="second-cancer" aria-labelledby="risk-title">
+<div><small>Long-term risks</small><h2 id="risk-title">Can radiotherapy cause another cancer?</h2>
+<p class="takeaway">Yes, but the chance is small. For most people, the expected benefit of treating their cancer outweighs this long-term risk.</p></div>
+<div class="answers">
+<details><summary>What is a second cancer?</summary><p>Radiation can damage healthy cells near the treatment area. Rarely, a damaged cell develops into a new cancer years or decades later. A second cancer is different from the original cancer coming back or spreading. A new cancer after treatment can also have other causes.</p></details>
+<details><summary>What affects my risk?</summary><p>There’s no single percentage that fits everyone. Your age at treatment, which organs receive radiation and the dose they receive all matter. The risk is generally higher for people treated at a younger age.</p></details>
+<details><summary>What can I do?</summary><p>If you have <a href="#radiation-sensitivity">Li-Fraumeni syndrome</a>, tell your doctor before planning. Ask your radiation oncologist how the plan limits radiation to healthy organs and what benefits they expect for you. At follow-up, ask whether you need screening beyond the usual checks for your age. Tell your doctor about new or persistent symptoms.</p></details>
+<a href="https://www.cancer.org/cancer/risk-prevention/radiation-exposure/x-rays-gamma-rays.html">Read about radiation and cancer risk <i class="up"></i></a>
+</div></section>
+<section data-topic id="resources"><div><small>Practical support</small><h2>Patient resources</h2><p>Use the planner for your first appointment, questions, treatment dates, symptoms and follow-up. For longer courses, download the separate 40-visit diary. Keep your completed pages private.</p>
+<a class="download" href="assets/site/radiotherapy-planner.pdf" download><i class="book"></i>Download my planner<i class="down"></i></a><p class="meta">PDF · 6 pages · A4 · 1.1 MB</p>
+</div><div class="links answers"><h3>Print individual worksheets</h3>
+<a class="resource-card" href="assets/site/my-questions.pdf"><span>Questions for my team (PDF)<i class="up"></i></span>Write down 12 questions, your team’s answers and what happens next. Print these five pages as often as you need.</a>
+<a class="resource-card" href="assets/site/symptom-diary.pdf"><span>Calendar and symptom diary (PDF)<i class="up"></i></span>Record up to 40 visits, five per page. Print extra copies of the last page for symptoms between visits or after treatment.</a>
+<h3>Preparing for treatment</h3><a class="resource-card" href="#online-advice"><span>Checking Google and ChatGPT advice<i class="back"></i></span>What to do when online advice differs from your treatment plan.</a><a class="resource-card" href="https://www.targetingcancer.com.au/radiation-therapy/treatment-process/"><span>Watch a treatment session<i class="up"></i></span>See how the machine moves and hear what it sounds like in this Targeting Cancer video.</a>
+<a class="resource-card" href="https://www.eviq.org.au/patients-and-carers/patient-information-sheets/treating-cancer-with-radiation-therapy/3366-understanding-radiation-therapy"><span>Planning scans and masks<i class="up"></i></span>Find eviQ guides to planning, contrast dye and fitted masks.</a>
+<a class="resource-card" href="https://connect.cancer.org.au/communities/easy-read-cancer-resources/radiation-therapy"><span>Easy Read guide<i class="up"></i></span>Short sentences and pictures explain radiation therapy.</a>
+<h3>Costs, travel and communication</h3><a class="resource-card" href="https://www.cancer.org.au/support-and-services/financial-assistance/what-will-i-have-to-pay-for-treatment"><span>What will I have to pay?<i class="up"></i></span>Ask for a written estimate, including scans, Medicare rebates and out-of-pocket costs.</a>
+<a class="resource-card" href="https://connect.cancer.org.au/communities/rural-regional-remote/just-diagnosed/financial-and-practical-help"><span>Travel and accommodation<i class="up"></i></span>Check state or territory assistance before booking travel. Ask your social worker about local transport.</a>
+<a class="resource-card" href="https://connect.cancer.org.au/communities/community-languages/radiation-therapy"><span>Cancer information in other languages<i class="up"></i></span>Read about radiotherapy in your preferred language.</a>
+<p class="note">Ask your centre to book an interpreter. To speak to Cancer Council through an interpreter, call <a href="tel:131450">13 14 50</a> and ask for <a href="tel:131120">13 11 20</a>.</p><h3>Support for you and your family</h3><a class="resource-card" href="https://www.cancer.org.au/support-and-services"><span>Cancer Council support<i class="up"></i></span>Call 13 11 20 for confidential support, counselling options and practical help.</a>
+<a class="resource-card" href="https://www.cancercouncil.com.au/wp-content/uploads/2026/11/Caring-for-Someone-with-Cancer-2026.pdf"><span>Caring for someone with cancer (PDF)<i class="up"></i></span>Help with appointments, daily care and looking after yourself as a carer.</a>
+<a class="resource-card" href="https://www.canteen.org.au/"><span>Canteen Australia<i class="up"></i></span>Support for young people aged 12 to 25 affected by cancer.</a>
+<details><summary>More Australian patient guides</summary><p><a href="https://www.eviq.org.au/patients-and-carers/patient-information-sheets">eviQ fact sheets</a></p><p><a href="https://connect.cancer.org.au/cancer-information/treatment/radiation-therapy">Cancer Council radiotherapy guide</a></p><p><a href="https://www.canceraustralia.gov.au/impacted-cancer/treatment/radiation-therapy">Cancer Australia</a></p><p><a href="https://www.healthdirect.gov.au/cancer">Healthdirect cancer overview</a></p></details></div></section></main>
+<dialog id="library" aria-labelledby="libraryHeading">
+<div class="library-head"><h2 id="libraryHeading">Patient library</h2><button type="button" aria-label="Close search" class="dismiss">×</button></div>
+<label class="searchBox"><i class="glass"></i><input type="search" aria-label="Search questions, topics and resources" placeholder="Search the guide" autofocus autocomplete="off" spellcheck="false"></label>
+<div class="filters" aria-label="Filter by type" role="group"></div>
+<div class="resultLabel" role="status"></div>
+<div class="matches"></div>
+<div class="library-bottom"><a href="#urgent">When to get medical help <i class="go"></i></a></div>
+</dialog>
+<footer><div><a class="brand" href="index.html"><i class="mark"></i>RadOnc<span>Vault</span></a><nav><a href="index.html">Home</a><a href="about-rodrigo.html">About</a><a href="about-rodrigo.html#appointments">Appointments</a><a href="#urgent">Get help</a><a href="#effects">Side effects</a><a href="#resources">Resources</a><a href="#top" aria-label="Back to top"><i class="back"></i></a></nav></div><div><p class="site-notice"><strong>Medical disclaimer</strong> The views I share here are my own. This site offers general information and can’t cover every situation or replace personal medical advice. Always follow your treating team’s instructions. If anything here differs from what you’ve been told, ask your team before making any changes.</p>© 2026 RadOncVault</div></footer><script>
+function revealAnswer() {
+ const target = document.getElementById(location.hash.slice(1));
+ if (window.renderTopic?.(target))return;
+ if (!target) return;
+ const explanation=target.closest('.explainer');
+ if(explanation){
+   explanation.open=true;
+   target.scrollIntoView({block:'start'});
+ }
+ const more = target.querySelector(':scope > .techMore');
+ if(more)more.open=true;
+ const phase = target.closest('.phase, .chapter');
+ if (phase && window.selectPhase) {
+   window.selectPhase(phase);
+   (target === phase ? phase.closest('section') : target).scrollIntoView({block:'start'});
+ }
+ if (target.matches('details')) {
+   target.open = true;
+   target.scrollIntoView({block:'start'});
+ }
+}
+window.addEventListener('hashchange', revealAnswer);
+revealAnswer();
+const toggle = document.querySelector('header button');
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape' && toggle.getAttribute('aria-expanded')==='true'){
+ toggle.setAttribute('aria-expanded','false');toggle.focus()
+ }
+});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))toggle.setAttribute('aria-expanded','false')})
+</script></body></html>
