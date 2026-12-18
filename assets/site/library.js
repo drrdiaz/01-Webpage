@@ -166,6 +166,14 @@
   </div><div class="topicBody"></div>`;
   document.body.append(sheet);
   const body=sheet.querySelector('.topicBody');
+  const topicTop=document.createElement('button');
+  topicTop.type='button';
+  topicTop.className='to-start floating-top';
+  topicTop.hidden=true;
+  topicTop.textContent='Back to top';
+  topicTop.onclick=()=>body.scrollTo(0,0);
+  body.addEventListener('scroll',()=>{topicTop.hidden=body.scrollTop<120},{passive:true});
+  sheet.append(topicTop);
   const back=sheet.querySelector('.topicBack');
   const close=sheet.querySelector('.topicClose');
   const sections=[...document.querySelectorAll('main > section[data-topic]')];
