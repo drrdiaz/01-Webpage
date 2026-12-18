@@ -94,3 +94,69 @@ footer nav[aria-label]{align-items:center}
  .mast header .mobile-home:before{display:none}
  .mast header .menu{padding-inline:12px;font-size:14px}
 }
+
+/* The patient guide's sticky columns do not apply to the post browser. */
+#linkedin-archive > div,#linkedin-archive #archive-browser{position:static;top:auto}
+#linkedin-archive #archive-browser{margin-top:1.5rem}
+:is(header nav,.reader,.topicBar,.library-bottom,.perspective,footer nav) a[href="index.html"]:not(.brand),header .mobile-home{white-space:nowrap;flex-shrink:0}
+a.to-start:not([hidden]){display:inline-flex;align-items:center;justify-content:center;min-height:38px;white-space:nowrap;border:1px solid #92d6ca;border-radius:32px;padding:0 14px;background:#082631;color:white;font:600 14px "DM Sans",sans-serif}
+a.to-start:hover{background:#16525a}
+a.floating-top{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:4vw;z-index:7;box-shadow:0 4px 15px #001e2826}
+a.floating-top[hidden]{display:none}
+body:has(.floating-top) footer{padding-bottom:72px}
+body:has(.floating-top) .credits{padding-bottom:76px}
+.reader:not([hidden]){gap:clamp(10px,1.8vw,28px)}
+.reader:not([hidden]) .brand{display:flex;align-items:center;color:white;white-space:nowrap;font-size:22px}
+.reader:not([hidden]) .brand .mark{display:inline-block;width:24px;height:24px;font-size:22px}
+@media(max-width:1050px){
+ .reader:not([hidden]){padding-inline:2.5vw;gap:10px}
+ .reader:not([hidden]) .brand{font-size:18px}
+ .reader:not([hidden]) .glass{display:none}
+}
+@media(max-width:880px){
+ .reader:not([hidden]){display:grid;grid-template-columns:repeat(6,1fr);height:auto;gap:1px 5px;padding:7px 3vw 2px;align-items:center}
+ .reader:not([hidden]) .brand{grid-column:1/4;justify-self:start;margin:0}
+ .reader:not([hidden]) a.home-link[href]{grid-column:4/7;justify-self:end;min-height:35px;padding-inline:12px}
+ .reader:not([hidden]) .to-start{grid-column:span 2;min-height:34px;padding:0 6px}
+ .reader:not([hidden]) :is(.stageLink,button,a:last-of-type){font-size:14px;justify-content:center;text-align:center}
+ .reader:not([hidden]) .stageLink[href="#questions"]{display:none}
+ .reader:not([hidden]):has(.index-toggle){grid-template-columns:repeat(4,1fr)}
+ .reader:not([hidden]):has(.index-toggle) .brand{grid-column:1/3}
+ .reader:not([hidden]):has(.index-toggle) .home-link[href]{grid-column:3/5}
+ .reader:not([hidden]):has(.index-toggle) .to-start{grid-column:span 1}
+ #directory-index{scroll-margin-top:105px}
+ html:has(.reader){scroll-padding-top:92px}
+ .library-bottom,#topicSheet .topicBar{flex-wrap:wrap}
+}
+@media(max-width:525px){
+ .hero header .brand,.mast header .brand{font-size:18px}
+ .hero header .mobile-home,.mast header .mobile-home{font-size:13px;padding-inline:10px;margin-right:8px}
+ .hero header .mobile-home:before,.mast header .mobile-home:before{display:none}
+ .mast header .menu{padding-inline:10px;font-size:14px}
+ .hero header .quick{font-size:13px;margin-right:4px}
+ .library-bottom a[href="index.html"]{padding-inline:10px}
+}
+@media(max-width:395px){
+ .hero header:has(.mobile-home) .brand{font-size:16px}
+ .hero header:has(.mobile-home){margin-inline:3vw}
+ .hero header .mobile-home{padding-inline:8px}
+ .reader:not([hidden]) :is(.stageLink,button,a:last-of-type),.reader:not([hidden]) .index-toggle{font-size:13px}
+ .reader:not([hidden]) .to-start{font-size:13px;padding-inline:6px}
+}
+@media(max-width:359px){
+ .hero header .quick{display:none}
+ .mast header .brand{font-size:16px}
+ .mast header.wrap{width:95%}
+ .reader:not([hidden]) .stageLink[href="#treatment"]{display:none}
+ .reader:not([hidden]):not(:has(.index-toggle)){grid-template-columns:repeat(4,1fr)}
+ .reader:not([hidden]):not(:has(.index-toggle)) .brand{grid-column:1/3}
+ .reader:not([hidden]):not(:has(.index-toggle)) a.home-link[href]{grid-column:3/5}
+ .reader:not([hidden]) .to-start{grid-column:span 1}
+}
+@media(max-width:880px){#directory-index.expanded{top:89px;max-height:calc(100dvh - 94px)}}
+@media(max-width:359px){
+ .hero header .quick[href="#urgent"]{display:block;font-size:12px}
+ .hero header:has(.mobile-home) .brand{font-size:15px}
+ .hero header .mobile-home{margin-right:4px;font-size:12px;padding:0 6px}
+}
+.mast footer.wrap{padding-bottom:4.5rem}

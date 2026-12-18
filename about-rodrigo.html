@@ -9,15 +9,15 @@
 <link rel="icon" href="assets/site/crosshair.svg">
 <link rel="stylesheet" href="assets/site/local.css">
 <link rel="stylesheet" href="css/profile.css?v=journey4">
-<link rel="stylesheet" href="css/navigation.css?v=home1">
+<link rel="stylesheet" href="css/navigation.css?v=back3">
 </head>
 <body id="top">
 <a class="skip" href="#profile">Skip to profile</a>
 <div class="mast">
 <header class="wrap">
-<a class="brand" href="index.html">RadOnc<span>Vault</span></a><a class="mobile-home" href="index.html">Home</a>
+<a class="brand" href="index.html">RadOnc<span>Vault</span></a><a class="mobile-home" href="index.html">Go back home</a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-<nav id="links" aria-label="Main"><a href="index.html">Home</a><a href="patients.html">Patients</a><a href="colleagues-edition.html">Colleagues</a><a aria-current="page" href="about-rodrigo.html">About</a><button type="button" class="approach-trigger" aria-haspopup="dialog" aria-controls="ai">My approach to AI</button>
+<nav id="links" aria-label="Main"><a href="index.html">Go back home</a><a href="patients.html">Patients</a><a href="colleagues-edition.html">Colleagues</a><a aria-current="page" href="about-rodrigo.html">About</a><button type="button" class="approach-trigger" aria-haspopup="dialog" aria-controls="ai">My approach to AI</button>
 <a class="book" href="#appointments">Appointments &amp; referrals</a>
 </nav>
 </header>
@@ -122,7 +122,7 @@
 <h2 id="approach-title">My approach to <em>AI</em></h2>
 <blockquote>“AI should augment, not replace, clinical judgement.”</blockquote>
 <p>I’m particularly interested in how AI can help clinicians review research. A summary is a starting point. I want to see who took part in the study, what the researchers measured and which uncertainties the summary left out.</p>
-<p>Before drawing a conclusion, I would check the original paper and consider how closely the evidence applies to the patient in front of me. That judgement is my responsibility.</p><a href="index.html" class="dialog-home">Home</a>
+<p>Before drawing a conclusion, I would check the original paper and consider how closely the evidence applies to the patient in front of me. That judgement is my responsibility.</p><a href="index.html" class="dialog-home">Go back home</a>
 </div>
 </dialog>
 <section id="appointments">
@@ -133,7 +133,7 @@
 <address><h3>Icon Cancer Centre Maitland</h3>Maitland Private Hospital<br>175 Chisholm Road<br>East Maitland NSW 2323<br><a class="line" href="https://iconcancercentre.com.au/centres/maitland/">Centre details and directions</a></address>
 </div></section>
 </main>
-<footer class="wrap"><a class="brand" href="index.html">RadOnc<span>Vault</span></a><nav aria-label="Footer"><a href="index.html">Home</a><a href="patients.html">Patients</a><a href="colleagues-edition.html">Colleagues</a><a href="about-rodrigo.html">About</a><a href="#appointments">Appointments</a></nav><span>© 2026 Dr Rodrigo Diaz</span><a href="https://www.linkedin.com/in/rodrigo-diaz-5ab67b88/">LinkedIn</a></footer>
+<footer class="wrap"><a class="brand" href="index.html">RadOnc<span>Vault</span></a><nav aria-label="Footer"><a href="index.html">Go back home</a><a href="patients.html">Patients</a><a href="colleagues-edition.html">Colleagues</a><a href="about-rodrigo.html">About</a><a href="#appointments">Appointments</a></nav><span>© 2026 Dr Rodrigo Diaz</span><a href="https://www.linkedin.com/in/rodrigo-diaz-5ab67b88/">LinkedIn</a></footer>
 <details class="wrap credits"><summary>Photography credits</summary>
 <p>Location photographs from Wikimedia Commons, resized and cropped for display. The cover includes a colour overlay. Each photograph retains its individual licence.</p><ul><li><a href="https://commons.wikimedia.org/wiki/File%3AAtardecer_nevado_tres_cruces.jpg">Atardecer nevado tres cruces</a> · JGM-CDL · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
 <li><a href="https://commons.wikimedia.org/wiki/File:MountArcherDay7.jpg">Fitzroy River from Mount Archer</a> · RegionalQueenslander · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
@@ -212,4 +212,4 @@ document.addEventListener('keydown',e => {
   if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {toggle(false);menu.focus();}
 });
 </script>
-</body></html>
+<a class="to-start floating-top" href="#top" hidden>Back to top</a><script>const backTop=document.querySelector(".floating-top");function updateTop(){backTop.hidden=scrollY<180}window.addEventListener("scroll",updateTop,{passive:true});updateTop()</script></body></html>

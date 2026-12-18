@@ -1,5 +1,5 @@
 <!doctype html><html lang="en-AU"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" href="assets/site/face0.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face4.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face1.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="assets/site/face2.ttf" as="font" type="font/ttf" crossorigin><title>RadOncVault · Dr Rodrigo Diaz</title><link rel="stylesheet" href="assets/site/local.css"><link rel="stylesheet" href="assets/site/site.css">
-<link rel="stylesheet" href="css/navigation.css?v=home1"><body id="top"><main><div class="hero">
+<link rel="stylesheet" href="css/navigation.css?v=back3"><body id="top"><main><div class="hero">
 <header><a class="brand" href="index.html"><i class="mark"></i>RadOnc<span>Vault</span></a><button aria-expanded="false" aria-label="Menu" onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='false')"><i></i></button>
 <nav onclick="this.previousElementSibling.setAttribute(&quot;aria-expanded&quot;,&quot;false&quot;)"><a aria-current="page" href="index.html">Home</a><a href="patients.html">Patients</a><a href="colleagues-edition.html">Colleagues</a><a href="about-rodrigo.html">About</a><a href="#appointments">Appointments &amp; referrals <i class="down"></i></a></nav></header>
 <div class="intro"><small>Radiation oncology</small><h1>RadOnc<span>Vault</span></h1><p>Radiotherapy explained for patients and families.<br> Clinical evidence for health professionals.</p></div></div>
@@ -22,4 +22,4 @@ document.addEventListener('keydown',e=>{
  }
 });
 document.addEventListener('click',e=>{if(!e.target.closest('header'))toggle.setAttribute('aria-expanded','false')})
-</script></body></html>
+</script><a class="to-start floating-top" href="#top" hidden>Back to top</a><script>const backTop=document.querySelector(".floating-top");function updateTop(){backTop.hidden=scrollY<180}window.addEventListener("scroll",updateTop,{passive:true});updateTop()</script></body></html>

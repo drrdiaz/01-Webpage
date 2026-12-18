@@ -158,7 +158,7 @@
   const sheet=document.createElement('dialog');
   sheet.id='topicSheet';
   sheet.innerHTML=`<div class="topicBar">
-    <a href="index.html">Home</a>
+    <a href="index.html">Go back home</a>
     <button type="button" class="topicBack">← Back</button>
     <a href="#all-topics">All topics</a>
     <a href="#urgent">Get help</a>
