@@ -255,3 +255,7 @@ details[id]{scroll-margin-top:28px}
 #suitability .nextStep{background:#e9f3ef;padding:20px 24px;border-left:3px solid var(--teal);margin-top:24px}
 #medicines>div:first-child a{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:900px){#suitability{display:block}#suitability>div:first-child{position:static;margin-bottom:36px}}
+
+.guide-byline{margin-top:20px;font:400 14px/1.6 "DM Sans",sans-serif;color:#dcebea}
+.guide-byline a{color:#a0eddd;text-decoration:underline;text-underline-offset:3px}
+.guide-byline span{white-space:nowrap}
