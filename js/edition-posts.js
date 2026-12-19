@@ -1,5 +1,6 @@
 (() => {
   // Public post summaries, 18 December 2026. Keep source order.
+  const rvSynced = [{"id":"7539794047759212544","siteId":1000000,"title":"Jung et al., STEREO, SBRT vs radiofrequency ablation for small hepatocellular carcinoma (phase III noninferiority)","day":"2026-12-19","url":"https://www.linkedin.com/feed/update/urn:li:activity:7539794047759212544/"},{"id":"7539558829144023040","siteId":1000001,"title":"Raad et al., pooled analysis of randomised trials of locoregional therapy in de novo metastatic breast cancer (Critical Reviews in Oncology/Hematology)","day":"2026-12-19","url":"https://www.linkedin.com/feed/update/urn:li:activity:7539558829144023040/"}];
   const posts = [
     [1,"Head and neck contouring: do experts agree when they start from the same GTV?","Practical Radiation Oncology study of 32 experts across 11 countries contouring T1N2 tonsil and nasopharyngeal cases from a shared GTV and OAR set; highest agreement on CTV1, widest variation in elective nodal volumes and OAR trade-offs."],
     [2,"Prostatectomy or radiotherapy? An 18-year Stockholm cohort on prostate cancer mortality","Journal of Urology cohort of 17,778 men treated curatively (2005–2023) comparing radical prostatectomy and radiotherapy; notes baseline age and risk differences, neoadjuvant hormone therapy rates, and need for dose/ADT/era-specific detail."],
@@ -117,6 +118,7 @@
   const archive = posts.map(([id,title,text]) => ({
     id, title, text, tags:Object.keys(sites).filter(site => sites[site].includes(id))
   }));
+  archive.unshift(...rvSynced.map(p=>({id:p.siteId,title:p.title,text:'',tags:[],url:p.url})));
   let matches = archive;
 
   function render() {
@@ -129,7 +131,7 @@
     all.textContent = expanded ? 'Show fewer posts' : 'Browse all ' + matches.length + ' posts';
     status.textContent = matches.length === 1 ? '1 post' : matches.length ? (start + 1) + '–' + end + ' of ' + matches.length + ' posts' : 'No posts found';
     results.replaceChildren();
-    for (const {id,title,text,tags} of matches.slice(start,end)) {
+    for (const {id,title,text,tags,url:directUrl} of matches.slice(start,end)) {
       const row = document.createElement('div');
       row.className = 'post-preview';
       row.id = 'post-' + id;
@@ -140,7 +142,7 @@
       heading.textContent = title;
       const body = document.createElement('p');
       body.textContent = text;
-      const url = originals.get(title.split(':')[0].toLowerCase());
+      const url = directUrl || originals.get(title.split(':')[0].toLowerCase());
       const link = document.createElement('a');
       link.href = url || feed.href;
       link.target = '_blank';
