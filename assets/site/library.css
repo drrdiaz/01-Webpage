@@ -111,7 +111,7 @@ details[open]:target>summary,details[open]>summary:focus-visible{background:#e6f
 #compare dt,#compare dd{margin:0}
 #compare dt{font:clamp(23px,1.85vw,32px)/1.15 var(--ser);letter-spacing:-.025em}
 #compare dd{color:#38515a;line-height:1.65;margin-top:10px;text-wrap:pretty}
-.treatment-picture{display:block;aspect-ratio:3/2;border-radius:12px;margin-bottom:18px;background:url(treatments.webp) 0.6% 0.6% / 202% auto no-repeat}
+.treatment-picture{display:block;aspect-ratio:3/2;border-radius:12px;margin-bottom:18px;background:url(treatments.jpg) 0.6% 0.6% / 202% auto no-repeat;background-image:image-set(url(treatments-1536.webp) type("image/webp"),url(treatments.jpg) type("image/jpeg"))}
 #compare dl div:nth-child(2) span{background-position:99.4% .6%}
 #compare dl div:nth-child(3) span{background-position:.6% 99.4%}
 #compare dl div:nth-child(4) span{background-position:99.4% 99.4%}

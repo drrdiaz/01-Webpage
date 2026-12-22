@@ -104,10 +104,13 @@
     medicines:'medications drugs systemic therapy chemotherapy interactions',
     'online-advice':'google chatgpt ai internet',
     schedule:'weekends holiday times dates',
+    'working-during-rt':'work employment job shifts working',
     'planning-time':'waiting delay MDM peer review',
     consultation:'first appointment MDT specialist',
     suitability:'cannot have treatment reasons unsafe',
+    brachytherapy:'brachy internal radiation implants',
     effects:'side effects symptoms area',
+    'hair-loss':'hair loss alopecia losing lose hair',
     'radiation-sensitivity':'inherited conditions genetic disorders',
     positioning:'falls lie flat restless'
   };
@@ -118,7 +121,7 @@
   }
   for(const el of document.querySelectorAll('section details:not(.explainer)')){
     const title=text(el.querySelector('summary'));
-    const extra=el.closest('#effects')?'side effects '+(/tired/.test(title)?'fatigue exhaustion energy':''):'';
+    const extra=el.closest('#effects')?'side effects '+(/tired/.test(title)?'fatigue exhaustion energy work employment working':''):'';
     const keywords = [
       [/panic/i,'panic cough anxious lie still worried claustrophobia'],
       [/mask fitted/i,'thermoplastic mask anxiety claustrophobia'],
@@ -283,24 +286,35 @@
     filters.append(b);
     return b;
   });
+  // Prioritise dedicated answers for common search terms.
+  const related = [
+    [/\b(brachytherapy|brachy|internal radiation|internal radiotherapy|implants?)\b/, 'brachytherapy'],
+    [/\b(alopecia|hair|baldness)\b/, 'hair-loss'],
+    [/\b(work|working|employment|job|shifts?)\b/, 'working-during-rt']
+  ];
   function render(){
     const q=normal(input.value);
     let terms=q.split(' ').filter(t=>t&&!['can','do','i','the','is','a','to','my','and','if','have','with','what','how','for','of','on','during','you','me','are'].includes(t));
     const specific=terms.filter(t=>!['before','after','radiotherapy','treatment','radiation','therapy','rt','will','should','need','when','get','about','while'].includes(t));
     if(specific.length)terms=specific;
     if(!terms.length&&q) terms.push(q);
+    const preferred=Object.hasOwn(firstMatch,q) ? firstMatch[q]
+      : related.find(([pattern])=>pattern.test(q) && !/\b(how|does|worked)\b/.test(q))?.[1];
     for(const b of buttons)b.setAttribute('aria-pressed',b.textContent===filter);
     const featured=!q&&filter==='All';
     const results=featured?popular.map(id=>index.find(x=>x.el.id===id)):index
       .filter(x=>filter==='All'||x.type===filter)
       .map(x=>{
-        let score=firstMatch[q]===x.el.id?50:0;
+        let score=preferred===x.el.id?50:0;
+        const title=normal(x.title);
         for(const t of terms){
-          if(x.words.includes(t))score+=10;
+          if(title.split(' ').includes(t))score+=16;
+          else if(x.words.split(' ').includes(t))score+=10;
+          else if(t.length>=3 && x.words.includes(t))score+=5;
           else if(x.body.includes(t))score++;
-          else return null;
+          else if(preferred!==x.el.id)return null;
         }
-        if(q&&normal(x.title).includes(q))score+=8;
+        if(q&&title.includes(q))score+=title===q?30:8;
         return {...x,score};
       }).filter(Boolean).sort((a,b)=>b.score-a.score);
     label.textContent=featured?'Popular searches':results.length+' result'+(results.length===1?'':'s');

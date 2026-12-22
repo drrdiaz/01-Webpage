@@ -51,6 +51,8 @@ header .mobile-home{display:none}
  font:600 14px/1.2 "DM Sans",sans-serif;gap:7px;align-items:center;
  justify-content:center;white-space:nowrap;text-decoration:none
 }
+body:has(header .mobile-home) :is(header nav,.reader,.topicBar,.library-bottom,.perspective,footer nav) a[href="index.html"]:not(.brand,:hover),
+header .mobile-home:not(:hover){background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
 :is(header nav,.reader,.topicBar,.library-bottom,.perspective,footer nav) a[href="index.html"]:not(.brand){display:inline-flex}
 :is(header nav,.reader,.topicBar,.library-bottom,.perspective,footer nav) a[href="index.html"]:not(.brand):before,header .mobile-home:before{
  content:"";width:16px;height:16px;flex:none;background:currentColor;
@@ -227,3 +229,19 @@ footer.wrap{padding-bottom:4.5rem}
  .patient-guide .reader:not([hidden]) .guide-top{grid-area:2/2/3/4}
  .patient-guide .reader:not([hidden]) .stageLink[href="#all-topics"]{grid-column:1}
 }
+picture{display:contents}
+
+@media(max-width:800px){
+ .patient-guide .hero header .quick,.patient-guide .reader a[href="#urgent"],#topicSheet .topicBar a[href="#urgent"]{
+  display:inline-flex;align-items:center;justify-content:center;background:#a0eddd;color:#062b33;
+  font-weight:700;border-radius:30px;min-height:40px;padding-inline:10px;white-space:nowrap
+ }
+ .patient-guide .hero header .mobile-home{padding-inline:5px;box-shadow:none}
+ .patient-guide .hero header .mobile-home:before{display:none}
+}
+@media(max-width:360px){
+ .patient-guide .hero header .mobile-home{display:none}
+ .patient-guide .hero header nav a[href="index.html"]{display:inline-flex}
+ .patient-guide .hero header .quick{margin-left:auto}
+}
+.doctor figure img{height:auto}
